@@ -2,7 +2,6 @@ import React, { Component } from 'react';
 import './App.css';
 import {Routes, Route} from "react-router-dom";
 import HomePage from "./Pages/HomePage/HomePage";
-import NavBar from "./Components/shared/NavBar/NavBar";
 import Page404 from './Pages/Page404/Page404'
 import Calculator from "./Pages/Calculator/Calculator";
 import SurfChooser from "./Pages/SurfChooser/SurfChooser";

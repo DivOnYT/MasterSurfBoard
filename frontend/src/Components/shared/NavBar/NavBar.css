@@ -43,7 +43,6 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    position: fixed;
     width: 100%;
     min-height: 75px;
     background-color: #132671;
