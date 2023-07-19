@@ -1,0 +1,19 @@
+.Footer {
+    left: 0; right: 0;
+    bottom: 0;
+    height: 100px;
+	display: flex;
+    background-color: #2a2a72;
+    background-image: linear-gradient(350deg, #3112A3 0%, #3369A3 74%);
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 2rem 2.5rem;
+    box-sizing: border-box;
+
+    grid-gap: 2rem;
+    color: #3E93F0;
+    gap: 2rem;
+    line-height: 1.5;
+    width: 100%;
+}

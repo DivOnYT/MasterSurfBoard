@@ -11,7 +11,7 @@ import About from "./Pages/About/About";
 class App extends Component{
   render() {
     return (
-      <div>
+      <div className={'App'}>
         <Routes>
           <Route path={"/"} element={<HomePage/>}/>
           <Route path={"/e-calculator"} element={<Calculator/>}/>

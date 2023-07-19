@@ -16,7 +16,9 @@ const NavBar = () => {
     return(
         <nav className={`navbar ${showLinks ? "show-nav" : "hide-nav"}`}>
             <div className={'NavBarGauche'}>
-                <img src={logo} width="70" height="70" className="LogoImage" alt={'MasterSurfBoard'}/>
+                <Link to={'/'}>
+                    <img src={logo} width="70" height="70" className="LogoImage" alt={'MasterSurfBoard'}/>
+                </Link>
                 <h1 className={'NavBarTitle'}>MasterSurfBoard</h1>
             </div>
             <ul className={'navbar_links'}>
