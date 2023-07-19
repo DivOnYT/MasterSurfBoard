@@ -2,6 +2,7 @@ import React, { Component, useState } from 'react';
 import './NavBar.css';
 import 'bootstrap';
 import logo from '../../../Resources/Icons/surboard.svg';
+import {Link} from "react-router-dom";
 
 const NavBar = () => {
 
@@ -20,24 +21,24 @@ const NavBar = () => {
             </div>
             <ul className={'navbar_links'}>
                 <li className={'navbar_items slideInDown-1'}>
-                    <a href='/' className={'navBarLink'}>
+                    <Link to='/' className={'navBarLink'}>
                         Accueil
-                    </a>
+                    </Link>
                 </li>
                 <li className={'navbar_items slideInDown-2'}>
-                    <a href='/' className={'navBarLink'}>
+                    <Link to='/e-calculator' className={'navBarLink'}>
                         Energy Calc
-                    </a>
+                    </Link>
                 </li>
                 <li className={'navbar_items slideInDown-3'}>
-                    <a href='/' className={'navBarLink'}>
+                    <Link to='/surf-chooser' className={'navBarLink'}>
                         SurfBoard Chooser
-                    </a>
+                    </Link>
                 </li>
                 <li className={'navbar_items slideInDown-4'}>
-                    <a href='/' className={'navBarLink'}>
+                    <Link to='/about' className={'navBarLink'}>
                         A Propos
-                    </a>
+                    </Link>
                 </li>
 
             </ul>
