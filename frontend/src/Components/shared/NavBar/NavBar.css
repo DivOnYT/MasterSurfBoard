@@ -47,6 +47,7 @@ h4 {
     letter-spacing: .3px;
     background-color: #233680;
     border: 2px solid #233680;
+    opacity: 100%;
     border-radius: 6px;
     justify-content: center;
     align-items: center;
@@ -57,6 +58,32 @@ h4 {
     font-weight: 500;
     text-decoration: none;
     display: flex;
+    cursor: pointer;
+}
+
+.ButtonAbout span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+
+.ButtonAbout span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+}
+
+.ButtonAbout:hover span {
+  padding-right: 25px;
+}
+
+.ButtonAbout:hover span:after {
+  opacity: 1;
+  right: 0;
 }
 
 .navbar {
@@ -67,7 +94,6 @@ h4 {
     min-height: 75px;
     background-color: #FFF; /* 132671 */
     color: #222;
-    opacity: 90%;
     padding: 1rem;
     box-shadow: 1px 1px 10px rgba(0,0,0,.1);
 }
