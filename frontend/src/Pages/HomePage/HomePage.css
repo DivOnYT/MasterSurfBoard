@@ -13,15 +13,22 @@
 .InfosHomePage {
     display: flex;
     justify-content: flex-start;
+    flex-direction: column;
 }
 
 .ImagesInfosHomePage {
     display:flex;
-    width:100%;
+    width:auto;
     flex-direction: row;
     border-collapse:collapse;
     border-spacing:0px;
     justify-content: center;
+    height: auto;
+    align-items: stretch;
+    margin-bottom: -40px;
+    padding-top: 5vh;
+    padding-bottom: 14vh;
+    overflow: hidden;
 }
 
 @keyframes Sharpeye-Animation {
@@ -51,9 +58,24 @@
     animation: LongBoard-Animation 4s infinite;
 }
 
-.Vague {
-    height: 100%;
+.grades-bg {
+    z-index: 0;
+    color: #fff;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: block;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.BottomWave {
     width: 100%;
+    top: auto;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
 }
 
 @media screen and (max-width: 767px) {
