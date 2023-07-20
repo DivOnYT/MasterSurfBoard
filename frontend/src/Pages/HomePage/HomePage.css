@@ -12,13 +12,15 @@
 
 .InfosHomePage {
     display: flex;
-    flex-direction: row;
     justify-content: flex-start;
-
 }
 
 .ImagesInfosHomePage {
+    display:flex;
     width:100%;
+    flex-direction: row;
+    border-collapse:collapse;
+    border-spacing:0px;
     justify-content: center;
 }
 
@@ -44,9 +46,14 @@
 
 .Longboard {
     margin-left: -30%;
-    z-index: 2;
+    z-index: 3;
     margin-top: 35px;
     animation: LongBoard-Animation 4s infinite;
+}
+
+.Vague {
+    height: 100%;
+    width: 100%;
 }
 
 @media screen and (max-width: 767px) {
