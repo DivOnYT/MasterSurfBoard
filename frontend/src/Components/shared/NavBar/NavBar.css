@@ -27,7 +27,7 @@
     font-family: 'Lato', sans-serif;
     font-style: normal;
     font-weight: 300;
-    text-shadow: 4px 4px 0px #25325b; /* FF3.5+, Opera 9+, Saf1+, Chrome, IE10 */
+    /*text-shadow: 4px 4px 0px #25325b; !* FF3.5+, Opera 9+, Saf1+, Chrome, IE10 *!*/
 
 }
 
@@ -45,10 +45,11 @@
     justify-content: space-between;
     width: 100%;
     min-height: 75px;
-    background-color: #132671;
-    color: #54cec6;
+    background-color: #FFF; /* 132671 */
+    color: #222;
     opacity: 90%;
     padding: 1rem;
+    box-shadow: 1px 1px 10px rgba(0,0,0,.1);
 }
 
 .navbar_links {
