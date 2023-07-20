@@ -1,20 +1,18 @@
-import React, { Component, useState } from 'react';
+import React, {Component, useEffect, useState} from 'react';
 import './NavBar.css';
 import 'bootstrap';
 import logo from '../../../Resources/Icons/surboard.svg';
 import {Link} from "react-router-dom";
 
-const NavBar = () => {
-
-    const [showLinks, setShowLinks] = useState(false)
+const NavBar = (data) => {
+    const { isOpened, setOpened } = data
 
     const handleShowLinks = () => {
-        setShowLinks(!showLinks)
+        setOpened(!isOpened)
     }
 
-
     return(
-        <nav className={`navbar ${showLinks ? "show-nav" : "hide-nav"}`}>
+        <nav className={`navbar ${isOpened ? "show-nav" : "hide-nav"}`}>
             <div className={'NavBarGauche'}>
                 <Link to={'/'}>
                     <img src={logo} width="70" height="70" className="LogoImage" alt={'MasterSurfBoard'}/>

@@ -1,3 +1,4 @@
+
 .HomePage {
     width: 100%;
     /*background-size: cover;*/
@@ -7,4 +8,81 @@
     flex-direction: column;
     justify-content: flex-start;
     color: white;
+}
+
+.InfosHomePage {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+
+}
+
+.ImagesInfosHomePage {
+    width:100%;
+    justify-content: center;
+}
+
+@keyframes Sharpeye-Animation {
+  50%{
+    transform: translateY(30px);
+  }
+}
+
+@keyframes LongBoard-Animation {
+  50%{
+    transform: translateY(-30px);
+  }
+}
+
+.Sharpeye {
+    position: absolute;
+    z-index: 4;
+    margin-left: -35%;
+    margin-top: 80px;
+    animation: Sharpeye-Animation 4s infinite;
+}
+
+.Longboard {
+    margin-left: -30%;
+    z-index: 2;
+    margin-top: 35px;
+    animation: LongBoard-Animation 4s infinite;
+}
+
+@media screen and (max-width: 767px) {
+    .Sharpeye {
+        margin-left: -5%;
+        margin-top: 80px;
+        animation: Sharpeye-Animation 4s infinite;
+    }
+    .Longboard {
+        margin-left: 20%;
+        margin-top: 35px;
+        animation: LongBoard-Animation 4s infinite;
+    }
+
+    /*   ACTIONS LORS DE L'AFFICHAGE DE LA NAVBAR  */
+    /*.show-nav .Longboard {*/
+    /*    margin-left: 20%;*/
+    /*    margin-top: 35px;*/
+    /*    animation: none;*/
+    /*}*/
+
+    /*.show-nav .Sharpeye {*/
+    /*    margin-left: -5%;*/
+    /*    margin-top: 80px;*/
+    /*    animation: none;*/
+    /*    visibility: hidden;*/
+    /*    !*transition: Sharpeye-Out-Animation 0.2s ease-out;*!*/
+    /*}*/
+
+    /*@keyframes Sharpeye-Out-Animation {*/
+    /*    from {*/
+    /*        opacity: 100%;*/
+    /*    }*/
+    /*    to {*/
+    /*        opacity: 0%;*/
+    /*        margin-left: -95%;*/
+    /*    }*/
+    /*}*/
 }

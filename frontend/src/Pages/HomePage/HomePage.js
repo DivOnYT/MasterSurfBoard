@@ -1,21 +1,27 @@
-import React, { Component } from 'react';
+import React, {Component, useState, useEffect} from 'react';
 import './HomePage.css';
-import NavBar from "../../Components/shared/NavBar/NavBar";
-import Footer from "../../Components/shared/Footer/Footer";
+import sharpeye from '../../Resources/Images/sharpeye.png';
+import longboard from '../../Resources/Images/longboard.png';
+import vague from '../../Resources/Images/vague.png'
 
-class HomePage extends Component {
-  render() {
+const HomePage = (data) => {
+    const { navBarOpened } = data
+
+    console.log(navBarOpened)
+
     return (
       <div className={'HomePage'}>
-        <div>
-
-          <button>Salut</button>
+        <div className={'InfosHomePage'}>
+          <div className={`ImagesInfosHomePage ${navBarOpened ? "show-nav" : "hide-nav"}`}>
+              <img className={'Vague'} src={vague} alt={''} />
+              <img className={'Sharpeye'} src={sharpeye} alt={''} width={225} height={600} />
+              <img className={'Longboard'} src={longboard} alt={''} width={200} height={800} />
+          </div>
 
         </div>
-        {/*<Footer/>*/}
       </div>
     );
-  }
+
 }
 
 export default HomePage;
