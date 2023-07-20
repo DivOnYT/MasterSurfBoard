@@ -3,8 +3,8 @@
     bottom: 0;
     height: 100px;
 	display: flex;
-    background-color: #2a2a72;
-    background-image: linear-gradient(350deg, #3112A3 0%, #3369A3 74%);
+    background-color: #000424;
+    background-image: linear-gradient(90deg,#00073c,#000424);
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;

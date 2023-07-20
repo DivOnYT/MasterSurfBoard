@@ -21,24 +21,32 @@ const NavBar = (data) => {
             </div>
             <ul className={'navbar_links'}>
                 <li className={'navbar_items slideInDown-1'}>
-                    <Link to='/' className={'navBarLink'}>
-                        Accueil
-                    </Link>
+                    <h4>
+                        <Link to='/' className={'navBarLink'}>
+                            Accueil
+                        </Link>
+                    </h4>
                 </li>
                 <li className={'navbar_items slideInDown-2'}>
-                    <Link to='/e-calculator' className={'navBarLink'}>
-                        Energy Calc
-                    </Link>
+                    <h4>
+                        <Link to='/e-calculator' className={'navBarLink'}>
+                            Energy Calc
+                        </Link>
+                    </h4>
                 </li>
                 <li className={'navbar_items slideInDown-3'}>
-                    <Link to='/surf-chooser' className={'navBarLink'}>
-                        SurfBoard Chooser
-                    </Link>
+                    <h4>
+                        <Link to='/surf-chooser' className={'navBarLink'}>
+                            SurfBoard Chooser
+                        </Link>
+                    </h4>
                 </li>
                 <li className={'navbar_items slideInDown-4'}>
-                    <Link to='/about' className={'navBarLink'}>
-                        A Propos
-                    </Link>
+                    <button className={'ButtonAbout'}>
+                        <Link to='/about' className={'navBarLink'}>
+                            A Propos
+                        </Link>
+                    </button>
                 </li>
 
             </ul>
