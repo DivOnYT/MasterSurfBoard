@@ -11,8 +11,11 @@ const Footer = () => {
 
     return(
       <div className={'Footer'}>
+        <div>
           <div className={'MediasIcons'}>
           </div>
+        </div>
+
       </div>
     )
 }

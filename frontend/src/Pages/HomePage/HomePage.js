@@ -22,7 +22,7 @@ const HomePage = (data) => {
                       Been This Easy
                   </h1>
                   <div className={'description-hero-header'}>
-                      Surf is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
+                      MasterSurfBoard is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
                   </div>
                   <div className={'align-row'}>
                       <button className={`ButtonBlue`}>
