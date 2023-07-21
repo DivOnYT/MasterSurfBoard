@@ -4,6 +4,7 @@ import 'bootstrap';
 import discord from '../../../Resources/Icons/discordIcon.svg'
 import tiktok from '../../../Resources/Icons/tiktokIcon.svg'
 import {Link} from "react-router-dom";
+import logo from "../../../Resources/Icons/surboard.svg";
 
 const Footer = () => {
 
@@ -16,21 +17,27 @@ const Footer = () => {
 
     return(
       <div className={'Footer'}>
-        <div>
-          <div className={'SurfIconSite'}>
+        <div className={'FootBarGauche'}>
+          <Link to={'/'}>
+            <img src={logo} width="70" height="70" className="FooterLogoImage" alt={'MasterSurfBoard'}/>
+          </Link>
 
-          </div>
-          <div className={'MediasIcons'}>
-            <h1 className={'ContactUs'}>Contact Us</h1>
-            <Link to={''}>
-              <img src={discord} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
-            </Link>
-            <Link to={'https://www.tiktok.com/@surflife__'}>
-              <img src={tiktok} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
-            </Link>
-          </div>
-          <div className={'LeftContent'}>
-          </div>
+        </div>
+
+        <div className={'MediasIcons'}>
+          <h1 className={'ContactUs'}>Contact Us</h1>
+          <Link to={''}>
+            <img src={discord} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
+          </Link>
+          <Link to={'https://www.tiktok.com/@surflife__'}>
+            <img src={tiktok} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
+          </Link>
+        </div>
+        <div className={'Supporting'}>
+          <h1 className={'FadeText'}>Support Us</h1>
+        </div>
+        <div className={'FootBarDroite'}>
+          <h1 className={'FootBarText'}>Copyrigths MasterSurfBoard 2023-2024</h1>
         </div>
 
       </div>

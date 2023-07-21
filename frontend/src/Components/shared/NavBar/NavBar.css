@@ -9,11 +9,11 @@
 /*}*/
 
 .NavBarGauche {
-    margin-left: 20px;
+    margin-left:60px;
     margin-bottom: 20px;
     margin-top: initial;
     display: flex;
-    align-content: flex-start;
+    align-content: center;
 }
 
 @font-face {
@@ -22,10 +22,11 @@
 }
 
 .NavBarTitle {
-    margin-top: 45px;
-    margin-left: 20px;
+    margin-top: 50px;
+    margin-left: 30px;
     font-style: normal;
     color: #282a3a;
+    font-family: Matter,Arial,sans-serif;
     /*text-shadow: 4px 4px 0px #25325b; !* FF3.5+, Opera 9+, Saf1+, Chrome, IE10 *!*/
 
 }
