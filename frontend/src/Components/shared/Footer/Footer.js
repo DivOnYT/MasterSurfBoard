@@ -5,6 +5,8 @@ import discord from '../../../Resources/Icons/discordIcon.svg'
 import tiktok from '../../../Resources/Icons/tiktokIcon.svg'
 import {Link} from "react-router-dom";
 import logo from "../../../Resources/Icons/surboard.svg";
+import paypal from '../../../Resources/Icons/Paypal.png'
+import Coffee from '../../../Resources/Icons/BuyCoffee.svg'
 
 const Footer = () => {
 
@@ -19,7 +21,7 @@ const Footer = () => {
       <div className={'Footer'}>
         <div className={'FootBarGauche'}>
           <Link to={'/'}>
-            <img src={logo} width="70" height="70" className="FooterLogoImage" alt={'MasterSurfBoard'}/>
+            <img src={logo} width="80" height="80" className="FooterLogoImage" alt={'MasterSurfBoard'}/>
           </Link>
 
         </div>
@@ -35,6 +37,12 @@ const Footer = () => {
         </div>
         <div className={'Supporting'}>
           <h1 className={'FadeText'}>Support Us</h1>
+          <Link to={''}>
+            <img src={paypal} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
+          </Link>
+          <Link to={''}>
+            <img src={Coffee} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
+          </Link>
         </div>
         <div className={'FootBarDroite'}>
           <h1 className={'FootBarText'}>Copyrigths MasterSurfBoard 2023-2024</h1>
