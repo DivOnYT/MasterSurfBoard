@@ -41,13 +41,13 @@
     margin-top:50px;
     margin-left: 0px;
     margin-right:30px;
-    border-radius: 20px;
+    border-radius: 10px;
 }
 
 .ContactUs {
     position: absolute;
     margin-top: -125px;
-    margin-left:-45%;
+    margin-left:-40%;
     font-weight: 700;
     line-height: 1em;
     font-family: Matter,Arial,sans-serif;
@@ -80,6 +80,8 @@
 .FadeText {
     position: absolute;
     text-align: center;
+    margin-top: -125px;
+    margin-right:-45%;
     font-weight: 700;
     line-height: 1em;
     font-family: Matter,Arial,sans-serif;
@@ -112,10 +114,19 @@
 .Supporting {
     display: flex;
     width: 330px;
-    justify-content: flex-start;
-    float: left;
+    justify-content: flex-end;
+    float: right;
     position: relative;
     align-items: center;
+}
+
+.WaveLogo {
+    margin-top: 50px;
+    margin-left: 20px;
+    font-style: normal;
+    font-size: 15px;
+    color: #282a3a;
+    font-family: Matter,Arial,sans-serif;
 }
 
 @media screen and (max-width: 767px) {
@@ -161,6 +172,5 @@
         margin-top: 50px;
         text-align: center;
         font-size: 10px;
-
     }
 }
