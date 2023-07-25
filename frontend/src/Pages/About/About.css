@@ -5,3 +5,35 @@
     justify-content: flex-start;
     flex-direction: column;
 }
+
+.AboutMe {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin: auto;
+
+}
+
+.ImgAboutMe {
+    display: inline-block;
+    max-width: 300px;
+    text-align: left;
+    padding: 30px;
+    /*background-color: #282a3a;*/
+    border-radius: 100px;
+    margin: 15px;
+    vertical-align: top;
+    /*outline: 1px solid #4a425e;*/
+}
+
+.TextAboutMe {
+    display: inline-block;
+    text-align: center;
+    padding: 30px;
+    background-color: #FFFFFF;
+    color: #282a3a;
+    outline: 3px solid #233680;
+    font-family: Matter,Arial,sans-serif;
+    opacity: 90%;
+    border-radius: 3px;
+}
