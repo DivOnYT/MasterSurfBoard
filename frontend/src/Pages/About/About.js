@@ -4,8 +4,10 @@ import './About.css';
 class About extends Component{
     render() {
         return (
-            <div>
-                <button>About Page</button>
+            <div className={'AboutPage'}>
+                <div>
+                    <button>Salut</button>
+                </div>
             </div>
         );
     }
