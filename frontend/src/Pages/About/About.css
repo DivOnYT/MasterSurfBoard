@@ -52,17 +52,20 @@
 
 .TextAboutMe {
     display: inline-block;
-    text-align: center;
+    text-align: left;
     padding: 1vh;
     height: 49vh;
     width: 25%;
     background-color: #FFFFFF;
     color: #282a3a;
-    outline: 3px solid #233680;
+    border-top: 3px solid #233680;
+    border-left: 3px solid #233680;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 1px;
+    border-bottom-left-radius: 1px;
     font-family: Matter,Arial,sans-serif;
     opacity: 90%;
     top: 166px;
-    border-radius: 3px;
     position: absolute;
     right: 10px;
 }
