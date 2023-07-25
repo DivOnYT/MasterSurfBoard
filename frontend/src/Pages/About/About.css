@@ -1,9 +1,32 @@
 .AboutPage {
     width: 100%;
-    height: 100%;
+    height: 55vh;
+    /*background-size: cover;*/
+    text-align: center;
     display: flex;
-    justify-content: flex-start;
+    /*align-items: center;*/
     flex-direction: column;
+    justify-content: flex-start;
+    color: white;
+    background: #FFF;
+}
+
+.rightDivAbout {
+    background: #eef6ff;
+    height: 55vh;
+    width: 40%;
+    top: 166px;
+    left: 0;
+    position: absolute;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 10px;
+}
+
+.leftDivAbout {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+
 }
 
 .AboutMe {
@@ -24,16 +47,22 @@
     margin: 15px;
     vertical-align: top;
     /*outline: 1px solid #4a425e;*/
+    right: 0;
 }
 
 .TextAboutMe {
     display: inline-block;
     text-align: center;
-    padding: 30px;
+    padding: 1vh;
+    height: 49vh;
+    width: 25%;
     background-color: #FFFFFF;
     color: #282a3a;
     outline: 3px solid #233680;
     font-family: Matter,Arial,sans-serif;
     opacity: 90%;
+    top: 166px;
     border-radius: 3px;
+    position: absolute;
+    right: 10px;
 }
