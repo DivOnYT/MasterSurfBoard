@@ -26,6 +26,7 @@
     display: flex;
     justify-content: space-between;
     flex-direction: row;
+    height: 49vh;
 
 }
 
@@ -41,10 +42,10 @@
     display: inline-block;
     max-width: 300px;
     text-align: left;
-    padding: 30px;
+    padding: 5vh;
     /*background-color: #282a3a;*/
     border-radius: 100px;
-    margin: 15px;
+    margin-left:10vw;
     vertical-align: top;
     /*outline: 1px solid #4a425e;*/
     right: 0;
@@ -53,20 +54,16 @@
 .TextAboutMe {
     display: inline-block;
     text-align: center;
-    height: 49vh;
     width: 25%;
     background-color: #FFFFFF;
     color: #282a3a;
-    border-top: 3px solid #233680;
-    border-left: 3px solid #233680;
+    padding-top: 15vh;
+    margin-right: 5vh;
     border-top-left-radius: 20px;
     border-top-right-radius: 1px;
     border-bottom-left-radius: 1px;
     font-family: Matter,Arial,sans-serif;
-    opacity: 90%;
     top: 166px;
     position: absolute;
     right: 10px;
-    padding-top: 1vh;
-    padding-bottom: 2vh;
 }

@@ -12,7 +12,16 @@ class About extends Component{
                   </div>
                   <div className={'leftDivAbout'}>
                     <img className={'ImgAboutMe'} src={celebi} alt={''} height={240} width={208.8} />
-                    <h1 className={'TextAboutMe'}>Je m'appelle Côme d'Hérouville et je suis passionné de surf et de programmation.</h1>
+                    <h1 className={'TextAboutMe'}>Je m'appelle
+                      <span className={'blue'}> Côme d'Hérouville </span>
+                      <span className={'yellow'}> et </span>
+                      je suis passionné de
+                      <span className={'blueSky'}> surf </span>
+                      <span className={'yellow'}> et </span>
+                      de
+                      <span className={'blueSky'}> programmation</span>
+                      .
+                    </h1>
                   </div>
 
                 </div>
