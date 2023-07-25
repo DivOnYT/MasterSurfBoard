@@ -52,8 +52,7 @@
 
 .TextAboutMe {
     display: inline-block;
-    text-align: left;
-    padding: 1vh;
+    text-align: center;
     height: 49vh;
     width: 25%;
     background-color: #FFFFFF;
@@ -68,4 +67,6 @@
     top: 166px;
     position: absolute;
     right: 10px;
+    padding-top: 1vh;
+    padding-bottom: 2vh;
 }
