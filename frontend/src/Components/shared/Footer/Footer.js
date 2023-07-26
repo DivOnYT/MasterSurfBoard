@@ -48,8 +48,8 @@ const Footer = () => {
           <Link to={''}>
             <img src={paypal} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
           </Link>
-          <Link to={''}>
-            <img src={Coffee} alt={'https://www.buymeacoffee.com/Comedhediv'} className={'Icons'} width={IconsWidth} height={IconsHeight} />
+          <Link to={'https://www.buymeacoffee.com/Comedhediv'}>
+            <img src={Coffee} alt={'Buy me a coffee. Its a platform to donate to creators'} className={'Icons'} width={IconsWidth} height={IconsHeight} />
           </Link>
         </div>
 
