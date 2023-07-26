@@ -1,4 +1,4 @@
-import React, {Component, useState, useEffect} from 'react';
+import React from 'react';
 import './HomePage.css';
 import sharpeye from '../../Resources/Images/sharpeye.png';
 import longboard from '../../Resources/Images/longboard.png';

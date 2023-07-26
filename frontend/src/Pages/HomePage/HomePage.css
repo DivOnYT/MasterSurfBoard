@@ -20,7 +20,7 @@
     display:flex;
     flex-direction: row;
     border-collapse:collapse;
-    border-spacing:0px;
+    border-spacing:0;
     justify-content: center;
     align-items: stretch;
     margin-bottom: -40px;
@@ -99,7 +99,7 @@
 
 .ButtonBlue{
     color: #fff;
-    letter-spacing: .3px;
+    letter-spacing: 3px;
     background-color: #233680;
     border: 2px solid #233680;
     height: 55px;
@@ -193,9 +193,9 @@
 .BottomWave {
     width: 100%;
     top: auto;
-    bottom: 0%;
-    left: 0%;
-    right: 0%;
+    bottom: 0;
+    left: 0;
+    right: 0;
 }
 
 @media screen and (max-width: 767px) {
@@ -215,10 +215,10 @@
         width: auto;
         height: auto;
         align-items: flex-start;
-        margin-top: 0px;
+        margin-top: 0;
         margin-left: 5%;
         margin-right: 5%;
-        padding-top: 0px;
+        padding-top: 0;
         padding-bottom: 115px;
         text-align: left;
     }
