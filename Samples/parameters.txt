@@ -1,0 +1,10 @@
+Paramètres à prendre en compte :
+
+    - Poids ( en kg/pounds )
+    - Taille ( en m )
+    - Forme Physique ( Acceptable, Athlétique )
+    - Niveau de surf ( Débutant, Débutant/Intermédiaire, Intermédiaire, Intermédiaire/Avancé, Avancé)
+    - Longueur des sessions (2 heures, 4 heures, 8 heures)
+    - taille des vagues (barrels, chill, engagées)
+    - Style de surf voulu (agressif chill etc..)
+    -
