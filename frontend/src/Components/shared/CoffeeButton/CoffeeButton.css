@@ -1,0 +1,40 @@
+.CoffeeButton {
+    height: 55px;
+    border: 2px solid #1e387d;
+    background-color: #e9f2fb;
+    border-radius: 6px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 23px;
+    padding-right: 23px;
+    font-size: 17px;
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    cursor: pointer;
+    transition: all 1s;
+}
+.CoffeeButton h1 {
+    font-size: 17px;
+    padding-top: 10px;
+    margin-left:0;
+    color: #4a4870;
+}
+
+.CoffeeButton img {
+    padding-top:0;
+    margin-left: 0;
+    margin-right: 0;
+
+    left: 0; right: 0;
+}
+
+.CoffeeButton:hover {
+    background-color: #243668;
+    border: 2px solid #e9f2fb;
+}
+
+.CoffeeButton:hover h1 {
+    color: #fdda37;
+    opacity: 90%;
+}
