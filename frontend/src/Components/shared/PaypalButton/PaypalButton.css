@@ -1,0 +1,41 @@
+.PaypalButton {
+    color: #4a435d;
+    letter-spacing: .3px;
+    background-color: #e9f2fb;
+    border: 2px solid #233680;
+    height: 55px;
+    margin-right: 20px;
+    padding-top: 0;
+    padding-left: 23px;
+    padding-right: 23px;
+    font-size: 17px;
+    border-radius: 6px;
+    line-height: inherit;
+    cursor: pointer;
+    transition: all 0.5s;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.PaypalButton h1 {
+    font-size: 17px;
+    padding-top: 5px;
+    text-transform: lowercase;
+}
+
+.PaypalButton img {
+    padding-top:15px;
+    margin-left: 0;
+    float: right;
+    left: 0; right: 0;
+}
+
+.PaypalButton:hover {
+    background-color: #243668;
+    border: 2px solid #e9f2fb;
+}
+
+.PaypalButton:hover h1 {
+    color: #0d90c0;
+}
