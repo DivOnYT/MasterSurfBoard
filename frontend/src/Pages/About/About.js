@@ -3,6 +3,8 @@ import './About.css';
 import celebi from '../../Resources/Icons/celebi.png'
 import donate from '../../Resources/Images/donationAfter.png'
 import donation from '../../Resources/Icons/donate.png'
+import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton'
+import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton'
 
 class About extends Component{
     render() {
@@ -59,6 +61,10 @@ class About extends Component{
                     <br/><span className={'yellow'}>YOU </span>
                     make this website live. You can view the links below.
                   </p>
+                  <div className={'DonateButtons'}>
+                    <PaypalButton/>
+                    <CoffeeButton/>
+                  </div>
                 </div>
                 <img className={'DonationImg'} src={donate} alt={''} width={800} height={1066}/>
 

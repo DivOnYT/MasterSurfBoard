@@ -67,3 +67,9 @@
 .DonationImg {
     border-radius: 20px;
 }
+
+.DonateButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
