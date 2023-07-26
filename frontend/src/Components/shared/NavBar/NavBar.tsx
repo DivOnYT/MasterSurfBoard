@@ -42,13 +42,13 @@ const NavBar = (data) => {
                     </h4>
                 </li>
                 <li className={'navbar_items slideInDown-4'}>
-                    <button className={'ButtonAbout'}>
-                        <Link to='/about' className={'navBarLink'}>
+                    <Link to='/about'>
+                        <button className={'ButtonAbout'}>
                             <span>
                                 About
                             </span>
-                        </Link>
-                    </button>
+                        </button>
+                    </Link>
                 </li>
 
             </ul>
