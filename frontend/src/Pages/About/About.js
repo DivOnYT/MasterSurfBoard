@@ -1,30 +1,68 @@
 import React, { Component } from 'react';
 import './About.css';
 import celebi from '../../Resources/Icons/celebi.png'
-import wave from "../../Resources/Images/wave-asset.svg";
+import donate from '../../Resources/Images/donationAfter.png'
+import donation from '../../Resources/Icons/donate.png'
 
 class About extends Component{
     render() {
         return (
             <div className={'AboutPage'}>
-                <div className={'AboutMe'}>
-                  <div className={'rightDivAbout'}>
+              <div className={'aboutMe'}>
+                  <img className={'ImgAboutMe'} src={celebi} alt={''} height={240} width={208.8} />
+                  <div className={'TextAbout'}>
+                    <h1>About Us</h1>
+                    <h5>French Developer <span>& surfer</span></h5>
+                    <p className={'TextAboutMe'}>
+                      My name is
+                      <span className={'blueSky'}> Côme d'Hérouville </span>
+                      . I was
+                      <span className={'blueSky'}> 17 </span>
+                      years old when I started this Project. I was living in French Polynesia
+                      with the mythic spot of
+                      <span className={'blueSky'}> Teahupoo</span>
+                      . I've started learning surfing by the way when I arrived.
+                      I quickly falled in love with surfing and I've searched how to get
+                      my own board. At this moment I realized that there is a lot of bullshit
+                      about
+                      <span className={'yellow'}> HOW </span>
+                      to choose your board. And I searched how to help you guys choosing your
+                      board on
+                      <span className={'yellow'}> easiest </span>
+                      way than before.
+                    </p>
                   </div>
-                  <div className={'leftDivAbout'}>
-                    <img className={'ImgAboutMe'} src={celebi} alt={''} height={240} width={208.8} />
-                    <h1 className={'TextAboutMe'}>Je m'appelle
-                      <span className={'blue'}> Côme d'Hérouville </span>
-                      <span className={'yellow'}> et </span>
-                      je suis passionné de
-                      <span className={'blueSky'}> surf </span>
-                      <span className={'yellow'}> et </span>
-                      de
-                      <span className={'blueSky'}> programmation</span>
-                      .
-                    </h1>
-                  </div>
-
                 </div>
+              <div className={'aboutMe'}>
+                <div className={'TextAbout'}>
+                  <h1>Support Us</h1>
+                    <h5>Support Us with Donations <img src={donation} alt={'Donation Icon'} width={25} height={25}/></h5>
+                    <p className={'TextAboutDonations'}>
+                      Donation ? What is this? Donation is gaving some Money to
+                      <span className={'blue'}> pay the servers </span>
+                      ,
+                      <span className={'blue'}> the developer </span>
+                      ( me xD for some news functionnalities ).
+                      Support all the
+                      <span className={'blueSky'}> kooks </span>
+                      or
+                      <span className={'blueSky'}> pro's </span> to choose future surfboards. They'll
+                      <span className={'heartRed'}> Thank you</span>
+                      .
+                    </p>
+                  <h5>How to donate to MasterSurfBoardz ?</h5>
+                  <p>
+                    It's simple all you need to do is send a bank transfer of the
+                    amount you want to the MasterSurfboardz paypal.
+                    <br/>You can also Buy a coffee to support my work.
+                    <br/>We will receiv it quickly and<span className={'heartRed'}> thanking </span>you so much.
+                    <br/><span className={'yellow'}>YOU </span>
+                    make this website live. You can view the links below.
+                  </p>
+                </div>
+                <img className={'DonationImg'} src={donate} alt={''} width={800} height={1066}/>
+
+              </div>
             </div>
         );
     }
