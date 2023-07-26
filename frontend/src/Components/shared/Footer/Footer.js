@@ -29,7 +29,7 @@ const Footer = () => {
 
         </div>
 
-        <div className={'MediasIcons'}>
+        <div className={'MediasIcons'} id={'SocialMedias'}>
           <h1 className={'ContactUs'}>Contact Us</h1>
           <Link to={''}>
             <img src={discord} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
@@ -43,7 +43,7 @@ const Footer = () => {
           <img src={board} alt={''} height={120} width={120} />
         </div>
 
-        <div className={'Supporting'}>
+        <div className={'Supporting'} id={'SupportUs'}>
           <h1 className={'FadeText'}>Support Us</h1>
           <Link to={''}>
             <img src={paypal} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
