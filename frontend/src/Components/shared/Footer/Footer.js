@@ -29,28 +29,8 @@ const Footer = () => {
 
         </div>
 
-        <div className={'MediasIcons'} id={'SocialMedias'}>
-          <h1 className={'ContactUs'}>Contact Us</h1>
-          <Link to={''}>
-            <img src={discord} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
-          </Link>
-          <Link to={'https://www.tiktok.com/@surflife__'}>
-            <img src={tiktok} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
-          </Link>
-        </div>
-
-        <div className={'IconBoard'} height={120} width={120}>
+        <div className={'IconBoard'}>
           <img src={board} alt={''} height={120} width={120} />
-        </div>
-
-        <div className={'Supporting'} id={'SupportUs'}>
-          <h1 className={'FadeText'}>Support Us</h1>
-          <Link to={''}>
-            <img src={paypal} alt={''} className={'Icons'} width={IconsWidth} height={IconsHeight} />
-          </Link>
-          <Link to={'https://www.buymeacoffee.com/Comedhediv'}>
-            <img src={Coffee} alt={'Buy me a coffee. Its a platform to donate to creators'} className={'Icons'} width={IconsWidth} height={IconsHeight} />
-          </Link>
         </div>
 
         <div className={'FootBarDroite'}>
