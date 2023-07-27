@@ -26,18 +26,18 @@ const HomePage = (data) => {
                       MasterSurfBoard is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
                   </div>
                   <div className={'align-row'}>
-                      <button className={`ButtonBlue`}>
-                          <Link to={'/surf-chooser'} className={'LinkColor'}>
+                      <Link to={'/surf-chooser'} className={'LinkColor'}>
+                          <button className={`ButtonBlue`}>
                               <span>
                                   Help me choose
                               </span>
-                          </Link>
-                      </button>
-                      <button className={'ButtonBlank'}>
-                          <Link to={'/about'} className={'LinkColor'}>
+                          </button>
+                      </Link>
+                      <Link to={'/about'} className={'LinkColor'}>
+                          <button className={'ButtonBlank'}>
                               About
-                          </Link>
-                      </button>
+                          </button>
+                      </Link>
                   </div>
               </div>
           </div>
