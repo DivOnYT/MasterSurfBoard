@@ -3,6 +3,7 @@ import './Calculator.css';
 
 class Calculator extends Component{
   render() {
+    document.title = "MasterSurfBoard - Calculator"
       return (
           <div>
               <div>

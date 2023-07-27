@@ -7,6 +7,7 @@ import {Link} from "react-router-dom";
 
 const HomePage = (data) => {
     const { navBarOpened } = data
+    document.title = "MasterSurfBoard"
 
     return (
       <div className={'HomePage'}>
