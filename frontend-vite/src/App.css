@@ -1,0 +1,38 @@
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.App{
+  background: #eef6ff; /* 3E93F0 */
+  color: #F0C432;
+}
+
+.blue {
+    color: #233680;
+}
+
+.cyan {
+  color: #eef6ff;
+}
+
+.grey {
+  color: #4a425e;
+}
+
+.yellow {
+  color : #F0C432;
+}
+
+.blueSky {
+  color: #3369A3;
+}
+
+.heartRed {
+  color: #98002e;
+}

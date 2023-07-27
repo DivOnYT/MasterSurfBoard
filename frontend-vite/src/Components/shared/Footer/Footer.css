@@ -1,0 +1,104 @@
+
+:root {
+  --color-background: #00073c ;
+  --stroke-width: calc(1em / 16);
+  --font-size: 30vmin;
+  --font-weight: 700;
+  --letter-spacing: calc(1em / 8);
+}
+
+.Footer {
+    left: 0; right: 0;
+    bottom: 0;
+    height: 250px;
+	display: flex;
+    background-color: #000424;
+    background-image: linear-gradient(90deg,#00073c,#000424);
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 2rem 2.5rem;
+    box-sizing: border-box;
+    grid-gap: 2rem;
+    color: #3E93F0;
+    gap: 2rem;
+    line-height: 1.5;
+    width: 100%;
+}
+
+.FooterLogoImage {
+    position:absolute;
+    border-radius: 50px;
+    margin-top: 20px;
+    margin-left: -40px;
+}
+
+.FootBarGauche {
+    margin-top: 25px;
+    margin-bottom: 20px;
+    display: flex;
+    align-content: flex-start;
+}
+
+
+.FootBarText {
+    margin-top: 75px;
+    margin-left: 20px;
+    font-style: normal;
+    font-size: 15px;
+    color: #282a3a;
+    font-family: Matter,Arial,sans-serif;
+    /*text-shadow: 4px 4px 0px #25325b; !* FF3.5+, Opera 9+, Saf1+, Chrome, IE10 *!*/
+
+}
+
+.FootBarDroite {
+    margin-top: 100px;
+    margin-bottom: 20px;
+    display: flex;
+    align-content: flex-start;
+}
+
+
+.WaveLogo {
+    margin-top: 50px;
+    margin-left: 20px;
+    font-style: normal;
+    font-size: 15px;
+    color: #282a3a;
+    font-family: Matter,Arial,sans-serif;
+}
+
+@media screen and (max-width: 767px) {
+    .Footer {
+        height: 100%;
+        justify-content: space-between;
+        flex-direction: column;
+    }
+
+    .FootBarGauche {
+        width: 100%;
+        height: 50%;
+        padding-bottom: 150px;
+    }
+
+    .FooterLogoImage {
+        position: absolute;
+        height: 20%;
+        width: 20%;
+        border-radius: 100px;
+        left: 0;
+        right: 0;
+        margin-left: 35%;
+    }
+
+    .FootBarDroite {
+        margin-top: 0px;
+    }
+
+    .FootBarText {
+        margin-top: 50px;
+        text-align: center;
+        font-size: 10px;
+    }
+}

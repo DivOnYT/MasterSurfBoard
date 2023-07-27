@@ -1,0 +1,82 @@
+@font-face {
+	font-family: 'JoseFin';
+	src: url('../../Resources/fonts/JosefinSans-Italic.ttf') format('truetype')
+}
+
+.AboutPage {
+    width: 100%;
+    padding: 78px 0;
+    background-color: #ebf4fd; /*#191919*/
+    margin: 0;
+    font-family: 'JoseFin', sans-serif;
+    box-sizing: border-box;
+}
+
+.TextAbout {
+    display: flex;
+    flex-direction: column;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+
+.aboutMe {
+    width: 1130px;
+    max-width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.aboutMe h1 {
+    color: #4a425e;
+    font-size: 80px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+.aboutMe h5 {
+    color: #4a425e;
+    font-size: 25px;
+    text-transform: capitalize;
+    margin-bottom: 25px;
+}
+
+.ImgAboutMe {
+    height: auto;
+    width: 420px;
+    /*margin-left: 150px;*/
+    /*margin-right: 75px;*/
+}
+
+.aboutMe h5 {
+    width: 550px;
+}
+
+.aboutMe p {
+    color: #4a425e;
+    letter-spacing: 1px;
+    line-height: 28px;
+    font-size: 18px;
+    margin-bottom: 45px;
+}
+
+.aboutMe h5 span {
+    color: #233680; /* f9004d */
+}
+
+.DonationImg {
+    border-radius: 20px;
+}
+
+.DonateButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+.aboutMe h5 img {
+    margin-left: 5px;
+}
