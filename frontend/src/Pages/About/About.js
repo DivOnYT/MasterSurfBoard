@@ -97,14 +97,14 @@ class About extends Component{
                       <br/><br/>
                       Here it is :
                       <span className={'blue'}> MasterSurfBoard@gmail.com</span>
-                      <h5>Contact us by Social Medias</h5>
-                      <p>
+                    </p>
+                    <h5>Contact us by Social Medias</h5>
+                    <p>
                         You can join the discord server to talk about your experiences, fears, and anything related to surfing.
                         You can ask for advice on a surf clip from your last session.
                         <br/><br/>
                         You can also follow our tiktok account to follow upcoming events and updates.
                         <br/>You can just follow us for our pretty cool surf edits.
-                      </p>
                     </p>
                     <div className={'DonateButtons'}>
                       <PaypalButton/>

@@ -125,7 +125,7 @@
 
 .cont:hover .discordImg {
     -webkit-animation: DiscordExtension 1s ease-in-out;
-    -ms-animation: DiscordExtension 0.5s ease-in-out;
+    -ms-animation: DiscordExtension 1s ease-in-out;
     animation: DiscordExtension  1s ease-in-out;
     -webkit-animation-fill-mode: forwards;
     animation-fill-mode: forwards;
@@ -143,18 +143,20 @@
 
 .cont:hover .Discord {
     /*animation*/
-    -webkit-animation: disappear 1s ease-in-out;
-    -ms-animation: disappear 1s ease-in-out;
-    animation: disappear 1s ease-in-out;
+    -webkit-animation: disappear 2s ease-in-out;
+    -ms-animation: disappear 2s ease-in-out;
+    animation: disappear 2s ease-in-out;
     -webkit-animation-fill-mode: forwards;
     /* Chrome, Safari, Opera */
     animation-fill-mode: forwards;
 }
+
+
 .cont:hover > .Discord {
     /*animation*/
-    -webkit-animation: appear 1s ease-in-out;
-    -ms-animation: appear 1s ease-in-out;
-    animation: appear 1s ease-in-out;
+    -webkit-animation: appear 2s ease-in-out;
+    -ms-animation: appear 2s ease-in-out;
+    animation: appear 2s ease-in-out;
     -webkit-animation-fill-mode: forwards;
     /* Chrome, Safari, Opera */
     animation-fill-mode: forwards;
