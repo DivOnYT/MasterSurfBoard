@@ -1,18 +1,23 @@
 import React, { Component } from 'react';
 import './About.css';
+
+/*  IMPORT DE COMPONENTS REACT */
+import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton'
+import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton'
+import DiscordButton from '../../Components/shared/DiscordButton/DiscordButton'
+
+/* IMPORT DE RESOURCES*/
+import ContactImage from '../../Resources/Images/ContactImage.jpg'
+import Mail from '../../Resources/Icons/mail.png'
 import celebi from '../../Resources/Icons/celebi.png'
 import donate from '../../Resources/Images/donationAfter.png'
 import donation from '../../Resources/Icons/donate.png'
-import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton'
-import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton'
-import ContactImage from '../../Resources/Images/ContactImage.jpg'
-import Mail from '../../Resources/Icons/mail.png'
 
 class About extends Component{
     render() {
       document.title = "MasterSurfBoard - About"
         return (
-            <div className={'AboutPage'}>
+            <div className={'AboutPage'} id={'test'}>
               <div className={'aboutMe'}>
                   <img className={'ImgAboutMe'} src={celebi} alt={''} height={240} width={208.8} />
                   <div className={'TextAbout'}>
@@ -101,8 +106,14 @@ class About extends Component{
                         <br/>You can just follow us for our pretty cool surf edits.
                       </p>
                     </p>
+                    <div className={'DonateButtons'}>
+                      <PaypalButton/>
+                      <DiscordButton/>
+                    </div>
                   </div>
+
                 </div>
+
             </div>
         );
     }
