@@ -5,9 +5,12 @@ import donate from '../../Resources/Images/donationAfter.png'
 import donation from '../../Resources/Icons/donate.png'
 import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton'
 import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton'
+import ContactImage from '../../Resources/Images/ContactImage.jpg'
+import Mail from '../../Resources/Icons/mail.png'
 
 class About extends Component{
     render() {
+      document.title = "MasterSurfBoard - About"
         return (
             <div className={'AboutPage'}>
               <div className={'aboutMe'}>
@@ -69,6 +72,37 @@ class About extends Component{
                 <img className={'DonationImg'} src={donate} alt={''} width={800} height={1066}/>
 
               </div>
+              <div className={'aboutMe'}>
+                  <img className={'DonationImg'} src={ContactImage} alt={''} width={800} height={1066} />
+                  <div className={'TextAbout'}>
+                    <h1>Contact Us</h1>
+                    <h5>Contact Us <span>with e-mail</span><img className={'MailImg'} src={Mail} alt={'Mail Icon'} height={25} width={25}/></h5>
+                    <p className={'TextAboutMe'}>
+                      You can send us an email to let us know about any
+                      <span className={'heartRed'}> bugs</span>
+                      ,
+                      <span className={'heartRed'}> interesting </span>
+                      features to add,
+                      <span className={'heartRed'}> partnerships</span>
+                      .
+                      <br/>
+                      We make sure to read
+                      <span className={'yellow'}> all </span>
+                      your emails :)
+                      <br/><br/>
+                      Here it is :
+                      <span className={'blue'}> MasterSurfBoard@gmail.com</span>
+                      <h5>Contact us by Social Medias</h5>
+                      <p>
+                        You can join the discord server to talk about your experiences, fears, and anything related to surfing.
+                        You can ask for advice on a surf clip from your last session.
+                        <br/><br/>
+                        You can also follow our tiktok account to follow upcoming events and updates.
+                        <br/>You can just follow us for our pretty cool surf edits.
+                      </p>
+                    </p>
+                  </div>
+                </div>
             </div>
         );
     }
