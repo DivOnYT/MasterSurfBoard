@@ -1,7 +1,10 @@
+// @ts-ignore
 import React, {Component, useEffect, useState} from 'react';
 import './NavBar.css';
 import 'bootstrap';
-import logo from '../../../Resources/Icons/surboard.svg';
+
+import '../../../Resources/types'
+import logo from '../../../Resources/Icons/surboard.svg'
 import {Link} from "react-router-dom";
 
 const NavBar = (data) => {

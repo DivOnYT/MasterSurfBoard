@@ -98,6 +98,7 @@ h4 {
     background-color: #FFF; /* 132671 */
     color: #222;
     padding: 1rem;
+    backdrop-filter: blur(10px);
     box-shadow: 1px 1px 10px rgba(0,0,0,.1);
 }
 
