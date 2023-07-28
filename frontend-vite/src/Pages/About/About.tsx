@@ -5,6 +5,7 @@ import './About.css';
 import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton.tsx'
 import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton.tsx'
 import DiscordButton from '../../Components/shared/DiscordButton/DiscordButton.tsx'
+import TiktokButton from '../../Components/shared/TiktokButton/TiktokButton.tsx'
 
 /* IMPORT DE RESOURCES*/
 import ContactImage from '../../Resources/Images/ContactImage.webp'
@@ -106,9 +107,9 @@ class About extends Component{
                         You can also follow our tiktok account to follow upcoming events and updates.
                         <br/>You can just follow us for our pretty cool surf edits.
                     </p>
-                    <div className={'DonateButtons'}>
-                      <PaypalButton/>
+                    <div >
                       <DiscordButton/>
+                      <TiktokButton/>
                     </div>
                   </div>
 

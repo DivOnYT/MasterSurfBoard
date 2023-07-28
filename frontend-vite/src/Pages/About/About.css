@@ -74,7 +74,7 @@
 .DonateButtons {
     display: flex;
     flex-direction: row;
-    justify-content: flex-start;
+    justify-content: space-between;
 }
 
 .aboutMe h5 img {
