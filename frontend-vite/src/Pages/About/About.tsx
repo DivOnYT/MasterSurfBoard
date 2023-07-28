@@ -7,10 +7,10 @@ import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton.tsx'
 import DiscordButton from '../../Components/shared/DiscordButton/DiscordButton.tsx'
 
 /* IMPORT DE RESOURCES*/
-import ContactImage from '../../Resources/Images/ContactImage.jpg'
+import ContactImage from '../../Resources/Images/ContactImage.webp'
 import Mail from '../../Resources/Icons/mail.png'
-import celebi from '../../Resources/Icons/celebi.png'
-import donate from '../../Resources/Images/donationAfter.png'
+import celebi from '../../Resources/Icons/celebi.webp'
+import donate from '../../Resources/Images/donationAfter.webp'
 import donation from '../../Resources/Icons/donate.png'
 
 class About extends Component{
@@ -19,7 +19,7 @@ class About extends Component{
         return (
             <div className={'AboutPage'} id={'test'}>
               <div className={'aboutMe'}>
-                  <img className={'ImgAboutMe'} src={celebi} alt={''} height={240} width={208.8} />
+                  <img className={'ImgAboutMe'} src={celebi} alt={''}/>
                   <div className={'TextAbout'}>
                     <h1>About Us</h1>
                     <h5>French Developer <span>& surfer</span></h5>
@@ -78,7 +78,7 @@ class About extends Component{
 
               </div>
               <div className={'aboutMe'}>
-                  <img className={'DonationImg'} src={ContactImage} alt={''} width={800} height={1066} />
+                  <img className={'DonationImg'} src={ContactImage} alt={''} />
                   <div className={'TextAbout'}>
                     <h1>Contact Us</h1>
                     <h5>Contact Us <span>with e-mail</span><img className={'MailImg'} src={Mail} alt={'Mail Icon'} height={25} width={25}/></h5>
