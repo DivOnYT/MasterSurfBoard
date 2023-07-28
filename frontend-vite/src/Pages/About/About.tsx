@@ -75,7 +75,7 @@ class About extends Component{
                     <CoffeeButton/>
                   </div>
                 </div>
-                <img className={'DonationImg'} src={donate} alt={''} width={800} height={1066}/>
+                <img className={'DonationImg'} src={donate} alt={''}/>
 
               </div>
               <div className={'aboutMe'}>
