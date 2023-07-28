@@ -48,6 +48,14 @@ const HomePage = (data) => {
           <div className={'grades-bg'}>
               <img className={'BottomWave'} src={wave} alt={''}/>
           </div>
+          <div className={'HomeListInfos'}>
+              <h2>
+                  When We Say it’s
+                  <br/>
+                  Easy,
+                  <span className={'blue'}> We Mean it</span>
+              </h2>
+          </div>
       </div>
     );
 
