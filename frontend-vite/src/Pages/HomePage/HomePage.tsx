@@ -1,8 +1,12 @@
+// @ts-ignore
 import React from 'react';
 import './HomePage.css';
-import sharpeye from '../../Resources/Images/sharpeye.webp';
-import longboard from '../../Resources/Images/longboard.webp';
-import wave from '../../Resources/Images/wave-asset.svg';
+
+import '../../Resources/types'
+
+import sharpeye from '../../Resources/Images/sharpeye.webp'
+import longboard from '../../Resources/Images/longboard.webp'
+import wave from '../../Resources/Images/wave-asset.svg'
 import {Link} from "react-router-dom";
 
 const HomePage = (data) => {

@@ -1,11 +1,14 @@
-import React, { Component } from 'react';
+// @ts-ignore
+import React , { Component } from 'react';
 import './About.css';
 
+import '../../Resources/types'
+
 /*  IMPORT DE COMPONENTS REACT */
-import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton.tsx'
-import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton.tsx'
-import DiscordButton from '../../Components/shared/DiscordButton/DiscordButton.tsx'
-import TiktokButton from '../../Components/shared/TiktokButton/TiktokButton.tsx'
+import PaypalButton from '../../Components/shared/PaypalButton/PaypalButton'
+import CoffeeButton from '../../Components/shared/CoffeeButton/CoffeeButton'
+import DiscordButton from '../../Components/shared/DiscordButton/DiscordButton'
+import TiktokButton from '../../Components/shared/TiktokButton/TiktokButton'
 
 /* IMPORT DE RESOURCES*/
 import ContactImage from '../../Resources/Images/ContactImage.webp'
