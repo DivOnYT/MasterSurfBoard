@@ -16,13 +16,15 @@ const DiscordButton = () => {
       //     </button>
       //   </Link>
       // </div>
-      <div className="cont">
-        <button className="btn">
-          <h1 className={'Discord'}>
-            Discord
-          </h1>
-          <img className={'discordImg'} src={discord} height="40" width="40" alt={''}/>
-          </button>
+      <div className="DiscordCont">
+          <Link to={'/'}>
+              <button className="DiscordBtn">
+                  <h1 className={'Discord'}>
+                      Discord
+                  </h1>
+                  <img className={'discordImg'} src={discord} height="40" width="40" alt={''}/>
+              </button>
+          </Link>
         </div>
     )
 }

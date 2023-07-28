@@ -1,0 +1,136 @@
+
+@keyframes extendTiktok {
+    0% {
+        cursor: pointer;
+        border-radius: 100px;
+        } 10% {
+        background: #e9f2fb;
+        } 20% {
+        background: #e9f2fb; /* e9e9e9*/
+        } 100% {
+        width: 200px;
+        height: 80px;
+        border-radius: 100px;
+        background: #e9f2fb;
+        border: 5px solid #000000;
+        cursor: pointer;
+        }
+    }
+
+@keyframes disappearTiktok {
+    0% {
+        opacity: 0;
+        } 20% {
+        color: #000000;
+        } 100% {
+        opacity: 1;
+        }
+    }
+
+@keyframes appearTiktok {
+    0% {
+        opacity: 0;
+        } 70% {
+        opacity: 0;
+        } 100% {
+        opacity: 1;
+        }
+    }
+
+@keyframes TiktokExtension {
+    0% {
+        margin-left: 10px;
+    }
+    100% {
+        margin-left:30px;
+    }
+}
+
+.TiktokCont {
+    float: right;
+    margin-right: 50%;
+    position: inherit;
+}
+
+.TiktokBtn {
+    width: 80px;
+    height: 80px;
+    border-radius: 100px;
+    background: #e9f2fb;
+    position: absolute;
+    border: 5px solid #000000
+}
+
+.TiktokBtn > .Tiktok {
+    font-size: 20px;
+    padding-top: 10px;
+    margin-left:0;
+    color: #000000;
+}
+
+.Tiktok {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    font-family: 'JoseFin', sans-serif;
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+    filter: alpha(opacity=0);
+    opacity: 0;
+    text-transform: lowercase;
+}
+
+.TiktokCont:hover .TiktokImg {
+    -webkit-animation: TiktokExtension 1s ease-in-out;
+    -ms-animation: TiktokExtension 1s ease-in-out;
+    animation: TiktokExtension  1s ease-in-out;
+    -webkit-animation-fill-mode: forwards;
+    animation-fill-mode: forwards;
+}
+
+.TiktokCont:hover .TiktokBtn {
+    /*animation*/
+    -webkit-animation: extendTiktok 1s ease-in-out;
+    -ms-animation: extendTiktok 1s ease-in-out;
+    animation: extendTiktok 1s ease-in-out;
+    -webkit-animation-fill-mode: forwards;
+    /* Chrome, Safari, Opera */
+    animation-fill-mode: forwards
+    }
+
+.TiktokCont:hover .Tiktok {
+    /*animation*/
+    -webkit-animation: disappearTiktok 2s ease-in-out;
+    -ms-animation: disappearTiktok 2s ease-in-out;
+    animation: disappearTiktok 2s ease-in-out;
+    -webkit-animation-fill-mode: forwards;
+    /* Chrome, Safari, Opera */
+    animation-fill-mode: forwards;
+}
+
+
+.TiktokCont:hover > .Tiktok {
+    /*animation*/
+    -webkit-animation: appearTiktok 2s ease-in-out;
+    -ms-animation: appearTiktok 2s ease-in-out;
+    animation: appearTiktok 2s ease-in-out;
+    -webkit-animation-fill-mode: forwards;
+    /* Chrome, Safari, Opera */
+    animation-fill-mode: forwards;
+}
+
+.TiktokCont:hover .Tiktok {
+    margin-left: 40px;
+    padding-top: 27px;
+}
+
+.TiktokImg {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    position: absolute;
+    margin: auto;
+}
+

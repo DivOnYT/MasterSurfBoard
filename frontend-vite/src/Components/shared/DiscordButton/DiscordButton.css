@@ -53,6 +53,7 @@
 
 @keyframes extend {
     0% {
+        cursor: pointer;
         border-radius: 100px;
         } 10% {
         background: #e9f2fb;
@@ -63,6 +64,7 @@
         height: 80px;
         border-radius: 100px;
         background: #e9f2fb;
+        cursor: pointer;
         }
     }
 
@@ -95,7 +97,7 @@
     }
 }
 
-.btn {
+.DiscordBtn {
     width: 80px;
     height: 80px;
     border-radius: 100px;
@@ -104,7 +106,7 @@
     border: 5px solid #526aed
 }
 
-.btn > .Discord {
+.DiscordBtn > .Discord {
     font-size: 20px;
     padding-top: 10px;
     margin-left:0;
@@ -120,10 +122,16 @@
     margin: auto;
     -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
     filter: alpha(opacity=0);
+    font-family: 'JoseFin', sans-serif;
     opacity: 0
 }
 
-.cont:hover .discordImg {
+.DiscordCont{
+    cursor: pointer;
+    float: left;
+}
+
+.DiscordCont:hover .discordImg {
     -webkit-animation: DiscordExtension 1s ease-in-out;
     -ms-animation: DiscordExtension 1s ease-in-out;
     animation: DiscordExtension  1s ease-in-out;
@@ -131,7 +139,7 @@
     animation-fill-mode: forwards;
 }
 
-.cont:hover .btn {
+.DiscordCont:hover .DiscordBtn {
     /*animation*/
     -webkit-animation: extend 1s ease-in-out;
     -ms-animation: extend 1s ease-in-out;
@@ -141,7 +149,7 @@
     animation-fill-mode: forwards
     }
 
-.cont:hover .Discord {
+.DiscordCont:hover .Discord {
     /*animation*/
     -webkit-animation: disappear 2s ease-in-out;
     -ms-animation: disappear 2s ease-in-out;
@@ -152,7 +160,7 @@
 }
 
 
-.cont:hover > .Discord {
+.DiscordCont:hover > .Discord {
     /*animation*/
     -webkit-animation: appear 2s ease-in-out;
     -ms-animation: appear 2s ease-in-out;
@@ -162,9 +170,13 @@
     animation-fill-mode: forwards;
 }
 
-.cont:hover .Discord {
+.DiscordCont:hover .Discord {
     margin-left: 40px;
-    padding-top: 25px;
+    padding-top: 27px;
+}
+
+.DiscordCont:hover {
+    cursor: pointer;
 }
 
 .discordImg {
