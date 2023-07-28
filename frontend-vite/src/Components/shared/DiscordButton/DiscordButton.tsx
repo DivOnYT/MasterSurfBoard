@@ -2,6 +2,8 @@
 import React from 'react';
 import './DiscordButton.css';
 
+import '../../../Resources/types'
+
 import discord from '../../../Resources/Icons/discordIcon.svg'
 
 import {Link} from "react-router-dom";

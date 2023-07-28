@@ -2,6 +2,7 @@
 import React from 'react';
 import './TiktokButton.css';
 
+import '../../../Resources/types'
 import tiktok from '../../../Resources/Icons/LogoTiktok.svg'
 
 import {Link} from "react-router-dom";
