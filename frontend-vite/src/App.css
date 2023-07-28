@@ -26,7 +26,8 @@ ul {
 }
 
 .yellow {
-  color : #F0C432;
+  /*color : #F0C432;*/
+  color: rgb(231, 185, 33);
 }
 
 .blueSky {
