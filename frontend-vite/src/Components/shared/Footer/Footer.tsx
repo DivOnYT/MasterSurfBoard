@@ -1,12 +1,12 @@
+// @ts-ignore
 import React, { Component, useState } from 'react';
 import './Footer.css';
 import 'bootstrap';
-import discord from '../../../Resources/Icons/discordIcon.svg'
-import tiktok from '../../../Resources/Icons/tiktokIcon.svg'
 import {Link} from "react-router-dom"
+
+import '../../../Resources/types'
+
 import logo from "../../../Resources/Icons/surboard.svg"
-import paypal from '../../../Resources/Icons/Paypal.png'
-import Coffee from '../../../Resources/Icons/BuyCoffee.svg'
 import board from '../../../Resources/Icons/1Surf.svg'
 import wave from '../../../Resources/Icons/wave.svg'
 
