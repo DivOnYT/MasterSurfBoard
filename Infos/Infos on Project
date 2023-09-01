@@ -1,0 +1,25 @@
+frontend-react version :
+ - Old Version with no màJ
+ - to slow now so change to Vite.js
+ - to run -> npm run dev
+ - to build -> npm run build
+
+frontend-vite version:
+ - last version
+ - faster
+ - to run -> npm run dev
+ - to build -> npm run build
+
+backend :
+ - Python django backend
+
+Design Inspiration :
+ - https://www.joinsurf.com/
+
+Firebase :
+ - website -> https://mastersurfboard.firebaseapp.com/about
+ - how to deploy -> firebase deploy -> frontend-vite
+ - login to firebase -> firebase login
+
+Tester la rapidité des pages :
+ - https://pagespeed.web.dev/analysis
