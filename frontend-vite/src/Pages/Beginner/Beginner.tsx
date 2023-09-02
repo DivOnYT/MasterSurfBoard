@@ -3,7 +3,7 @@ import './Beginner.css';
 
 class BeginnerPage extends Component{
   render() {
-    document.title = "MasterSurfBoard - Beginner"
+    document.title = "SurfMaster - Beginner"
       return (
           <div>
               <div>

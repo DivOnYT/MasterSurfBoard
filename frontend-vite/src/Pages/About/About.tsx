@@ -19,7 +19,7 @@ import donation from '../../Resources/Icons/donate.png'
 
 class About extends Component{
     render() {
-      document.title = "MasterSurfBoard - About"
+      document.title = "SurfMaster - About"
         return (
             <div className={'AboutPage'} id={'test'}>
               <div className={'aboutMe'}>
@@ -64,10 +64,10 @@ class About extends Component{
                       <span className={'heartRed'}> Thank you</span>
                       .
                     </p>
-                  <h5>How to donate to MasterSurfBoardz ?</h5>
+                  <h5>How to donate to SurfMaster ?</h5>
                   <p>
                     It's simple all you need to do is send a bank transfer of the
-                    amount you want to the MasterSurfboardz paypal.
+                    amount you want to the SurfMaster paypal.
                     <br/>You can also Buy a coffee to support my work.
                     <br/>We will receiv it quickly and<span className={'heartRed'}> thanking </span>you so much.
                     <br/><span className={'yellow'}>YOU </span>
@@ -100,7 +100,7 @@ class About extends Component{
                       your emails :)
                       <br/><br/>
                       Here it is :
-                      <span className={'blue'}> MasterSurfBoard@gmail.com</span>
+                      <span className={'blue'}> SurfMaster@gmail.com</span>
                     </p>
                     <h5>Contact us by Social Medias</h5>
                     <p>

@@ -3,7 +3,7 @@ import './Videos.css';
 
 class VideosPage extends Component{
     render() {
-        document.title = "MasterSurfBoard - Watch Videos"
+        document.title = "SurfMaster - Watch Videos"
         return (
             <div>
                 <button>Page Watch Videos</button>
