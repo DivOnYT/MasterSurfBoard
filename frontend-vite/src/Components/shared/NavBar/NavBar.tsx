@@ -18,9 +18,9 @@ const NavBar = (data) => {
         <nav className={`navbar ${isOpened ? "show-nav" : "hide-nav"}`}>
             <div className={'NavBarGauche'}>
                 <Link to={'/'}>
-                    <img src={logo} width="70" height="70" className="LogoImage" alt={'MasterSurfBoard'}/>
+                    <img src={logo} width="70" height="70" className="LogoImage" alt={'SurfMaster'}/>
                 </Link>
-                <h1 className={'NavBarTitle'}>MasterSurfBoard</h1>
+                <h1 className={'NavBarTitle'}>SurfMaster</h1>
             </div>
             <ul className={'navbar_links'}>
                 <li className={'navbar_items slideInDown-1'}>
@@ -39,8 +39,8 @@ const NavBar = (data) => {
                 </li>
                 <li className={'navbar_items slideInDown-3'}>
                     <h4>
-                        <Link to='/surf-chooser' className={'navBarLink'}>
-                            SurfBoard Chooser
+                        <Link to='/watch' className={'navBarLink'}>
+                            Watch Videos
                         </Link>
                     </h4>
                 </li>

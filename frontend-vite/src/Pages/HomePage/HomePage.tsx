@@ -7,11 +7,13 @@ import '../../Resources/types'
 import sharpeye from '../../Resources/Images/sharpeye.webp'
 import longboard from '../../Resources/Images/longboard.webp'
 import wave from '../../Resources/Images/wave-asset.svg'
+import fastest from '../../Resources/Images/fast-flash.png'
+
 import {Link} from "react-router-dom";
 
 const HomePage = (data) => {
     const { navBarOpened } = data
-    document.title = "MasterSurfBoard"
+    document.title = "SurfMaster"
 
     return (
       <div className={'HomePage'}>
@@ -27,7 +29,7 @@ const HomePage = (data) => {
                       Been This Easy
                   </h1>
                   <div className={'description-hero-header'}>
-                      MasterSurfBoard is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
+                      SurfMaster is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
                   </div>
                   <div className={'align-row'}>
                       <Link to={'/surf-chooser'} className={'LinkColor'}>
@@ -55,6 +57,21 @@ const HomePage = (data) => {
                   Easy,
                   <span className={'blue'}> We Mean it</span>
               </h2>
+              <div className={'ItemsMean'}>
+                  <div className={'FastestItem'}>
+                      <img className={'FastestImg'} src={fastest} alt={''} />
+                      <div className={'FastestText'}>
+                          <h2 className={'faq-paragraph centered'}>
+                              <span className={'FastestSpan'}>
+                                  Get Started in Seconds
+                                  <br/>
+                              </span>
+                              Install the Surf Extension in two clicks.
+                          </h2>
+                      </div>
+                  </div>
+
+              </div>
           </div>
       </div>
     );

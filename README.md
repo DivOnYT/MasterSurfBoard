@@ -1,2 +1,2 @@
-# MasterSurfBoard
+# SurfMaster
 Little Website made in React with surfing content
