@@ -32,8 +32,8 @@ const NavBar = (data) => {
                 </li>
                 <li className={'navbar_items slideInDown-2'}>
                     <h4>
-                        <Link to='/e-calculator' className={'navBarLink'}>
-                            Energy Calc
+                        <Link to='/beginner' className={'navBarLink'}>
+                            Beginner
                         </Link>
                     </h4>
                 </li>
