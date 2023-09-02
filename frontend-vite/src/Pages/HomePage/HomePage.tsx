@@ -24,12 +24,12 @@ const HomePage = (data) => {
               </div>
               <div className={'hero-side-content-right'}>
                   <h1 className={'text-header'}>
-                      Choose Board Has
+                      Upgrade your Level Has
                       <span className={'blue'}> Never </span>
                       Been This Easy
                   </h1>
                   <div className={'description-hero-header'}>
-                      SurfMaster is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
+                      SurfMaster is a free to use website to upgrade your surf level by taking videos of your last surf, skate, BMX session and ask to professionals and the community.
                   </div>
                   <div className={'align-row'}>
                       <Link to={'/watch'} className={'LinkColor'}>
