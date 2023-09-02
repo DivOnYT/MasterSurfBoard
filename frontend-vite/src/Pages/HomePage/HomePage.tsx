@@ -32,10 +32,10 @@ const HomePage = (data) => {
                       SurfMaster is a free weight calculator for helping you choosing your surfboard. It takes your possible energy and calculate your potential on each board.
                   </div>
                   <div className={'align-row'}>
-                      <Link to={'/surf-chooser'} className={'LinkColor'}>
+                      <Link to={'/watch'} className={'LinkColor'}>
                           <button className={`ButtonBlue`}>
                               <span>
-                                  Help me choose
+                                  Get Started
                               </span>
                           </button>
                       </Link>
