@@ -23,6 +23,7 @@ const App = () => {
                     <Route path={'/beginner'} element={<BeginnerPage/>}/>
                     <Route path={'/plans'} element={<PlansPage/>}/>
                     <Route path={'/watch'} element={<VideosPage/>}/>
+                    <Route path={'/account/*'} element={<VideosPage/>}/>
                     <Route path={'/watch'} element={<Videos/>}/>
                     <Route path={'/about'} element={<About/>}/>
                     <Route path={'*'} element={<Page404/>}/>
