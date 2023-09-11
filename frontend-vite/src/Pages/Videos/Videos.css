@@ -1,0 +1,453 @@
+.watch-videos {
+    background-color: #eef6ff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+}
+
+.watch-videos .overlap-wrapper {
+    background-color: #eef6ff;
+    width: 1542px;
+    height: 1018px;
+}
+
+.watch-videos .overlap {
+    height: 1018px;
+    background-image: url(./img/surfing-1.png);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.watch-videos .glassmorphism {
+    position: relative;
+    width: 1542px;
+    height: 1018px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid;
+    border-color: transparent;
+    backdrop-filter: blur(50px) brightness(100%);
+    -webkit-backdrop-filter: blur(50px) brightness(100%);
+    border-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.1)) 1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.1) 100%);
+}
+
+.watch-videos .scroll-frame {
+    position: absolute;
+    width: 547px;
+    height: 988px;
+    top: 15px;
+    left: 497px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 50px #fac67b40;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.1) 100%);
+    background-image: url(./img/screeen-1.png);
+    background-size: cover;
+    background-position: 50% 50%;
+}
+
+.watch-videos .overlap-group {
+    position: relative;
+    height: 484px;
+    top: 504px;
+}
+
+.watch-videos .interactions {
+    position: absolute;
+    width: 89px;
+    height: 467px;
+    top: 0;
+    left: 458px;
+}
+
+.watch-videos .favorite {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 84px;
+    left: 11px;
+}
+
+.watch-videos .speech-bubble {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 169px;
+    left: 11px;
+}
+
+.watch-videos .forward-arrow {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 258px;
+    left: 11px;
+}
+
+.watch-videos .more {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 327px;
+    left: 11px;
+}
+
+.watch-videos .text-wrapper {
+    position: absolute;
+    width: 50px;
+    top: 139px;
+    left: 11px;
+    font-family: "Sora-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 15.7px;
+    white-space: nowrap;
+}
+
+.watch-videos .div {
+    position: absolute;
+    width: 49px;
+    top: 224px;
+    left: 12px;
+    font-family: "Sora-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 15.7px;
+    white-space: nowrap;
+}
+
+.watch-videos .surboard {
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    top: 386px;
+    left: 456px;
+}
+
+.watch-videos .user {
+    position: absolute;
+    width: 458px;
+    height: 231px;
+    top: 253px;
+    left: 0;
+}
+
+.watch-videos .icon {
+    width: 70px;
+    height: 70px;
+    top: 16px;
+    left: 28px;
+    position: absolute;
+    object-fit: cover;
+}
+
+.watch-videos .text-wrapper-2 {
+    position: absolute;
+    width: 82px;
+    height: 62px;
+    top: 23px;
+    left: 304px;
+    font-family: "Sora-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #233680e6;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 22.5px;
+}
+
+.watch-videos .text-wrapper-3 {
+    position: absolute;
+    width: 165px;
+    height: 62px;
+    top: 23px;
+    left: 112px;
+    font-family: "Sora-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 22.5px;
+}
+
+.watch-videos .p {
+    position: absolute;
+    width: 407px;
+    top: 96px;
+    left: 28px;
+    font-family: "Sora-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 15.7px;
+}
+
+.watch-videos .ellipse {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    top: 51px;
+    left: 288px;
+    background-color: #233680e6;
+    border-radius: 4px;
+}
+
+.watch-videos .notes {
+    position: absolute;
+    width: 127px;
+    height: 32px;
+    top: 167px;
+    left: 313px;
+}
+
+.watch-videos .star {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top: 0;
+    left: 2px;
+}
+
+.watch-videos .img {
+    left: 27px;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top: 0;
+}
+
+.watch-videos .star-2 {
+    left: 52px;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top: 0;
+}
+
+.watch-videos .star-3 {
+    left: 77px;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top: 0;
+}
+
+.watch-videos .star-4 {
+    left: 102px;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    top: 0;
+}
+
+.watch-videos .answers {
+    position: absolute;
+    width: 130px;
+    height: 50px;
+    top: 149px;
+    left: 181px;
+}
+
+.watch-videos .text-wrapper-4 {
+    position: absolute;
+    width: 82px;
+    height: 30px;
+    top: 12px;
+    left: 48px;
+    font-family: "Sora-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 15.7px;
+}
+
+.watch-videos .reply-all-arrow {
+    position: absolute;
+    width: 48px;
+    height: 50px;
+    top: 0;
+    left: 0;
+}
+
+.watch-videos .uploaded {
+    position: absolute;
+    width: 157px;
+    height: 50px;
+    top: 149px;
+    left: 22px;
+}
+
+.watch-videos .upload {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    top: 0;
+    left: 6px;
+}
+
+.watch-videos .text-wrapper-5 {
+    position: absolute;
+    width: 82px;
+    height: 28px;
+    top: 15px;
+    left: 56px;
+    font-family: "Sora-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: 15.7px;
+}
+
+.watch-videos .rectangle {
+    position: absolute;
+    width: 229px;
+    height: 8px;
+    top: 476px;
+    left: 0;
+    border-radius: 0px 50px 50px 0px;
+    background: linear-gradient(180deg, rgba(35, 54, 128, 0.9) 0%, rgba(35, 54, 128, 0.75) 100%);
+}
+
+.watch-videos .text-wrapper-6 {
+    position: absolute;
+    width: 238px;
+    height: 50px;
+    top: 952px;
+    left: 69px;
+    font-family: "Sora-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #eef6ff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 22.5px;
+}
+
+.watch-videos .profil {
+    position: absolute;
+    width: 253px;
+    height: 988px;
+    top: 15px;
+    left: 1267px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.03) 0%, rgba(0, 0, 0, 0.02) 100%);
+}
+
+.watch-videos .overlap-2 {
+    position: absolute;
+    width: 168px;
+    height: 150px;
+    top: 20px;
+    left: 43px;
+}
+
+.watch-videos .icon-2 {
+    width: 100px;
+    height: 100px;
+    top: 0;
+    left: 31px;
+    position: absolute;
+    object-fit: cover;
+}
+
+.watch-videos .text-wrapper-7 {
+    position: absolute;
+    width: 168px;
+    height: 51px;
+    top: 99px;
+    left: 0;
+    font-family: "Sora-Bold", Helvetica;
+    font-weight: 700;
+    color: #eef6ff;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 22.5px;
+}
+
+.watch-videos .nav-items {
+    display: flex;
+    flex-direction: column;
+    width: 152px;
+    align-items: flex-start;
+    gap: 32px;
+    position: absolute;
+    top: 187px;
+    left: 51px;
+}
+
+.watch-videos .item {
+    position: relative;
+    width: 87px;
+    height: 25px;
+}
+
+.watch-videos .img-2 {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    top: 0;
+    left: 0;
+}
+
+.watch-videos .text-wrapper-8 {
+    position: absolute;
+    top: -1px;
+    left: 38px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #eef6ff;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.watch-videos .logout {
+    position: absolute;
+    width: 20px;
+    height: 21px;
+    top: 950px;
+    left: 64px;
+}
+
+.watch-videos .text-wrapper-9 {
+    position: absolute;
+    top: 947px;
+    left: 106px;
+    font-family: "Manrope-Regular", Helvetica;
+    font-weight: 400;
+    color: #eef6ff;
+    font-size: 18px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.watch-videos .hand-holding-heart {
+    width: 50px;
+    height: 50px;
+    top: 953px;
+    left: 16px;
+}
+.image {
+    width: 1542px;
+    height: 1018px;
+}
+
+.image .surfing {
+    width: 1542px;
+    height: 1018px;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+}
