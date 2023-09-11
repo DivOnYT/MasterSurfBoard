@@ -1,0 +1,814 @@
+.plans-page {
+    background-color: #eef6ff;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+}
+
+.plans-page .plans-page-n {
+    background-color: #eef6ff;
+    overflow: hidden;
+    width: 100%;
+    height: 1018px;
+}
+
+.plans-page .overlap-group {
+    position: relative;
+    width: 100%;
+    height: 1238px;
+    top: -37px;
+    left: -32px;
+}
+
+.plans-page .ellipse {
+    position: absolute;
+    width: 307px;
+    height: 331px;
+    top: 675px;
+    left: 162px;
+    background-color: #93c3ff;
+    border-radius: 153.5px/165.5px;
+}
+
+.plans-page .rectangle {
+    position: absolute;
+    width: 427px;
+    height: 381px;
+    top: 763px;
+    left: 1077px;
+    background-color: #1967ff;
+    transform: rotate(41.91deg);
+}
+
+.plans-page .div {
+    position: absolute;
+    width: 422px;
+    height: 410px;
+    top: 88px;
+    left: 1056px;
+    background-color: #2d4086;
+    border-radius: 211px/205px;
+}
+
+.plans-page .polygon {
+    position: absolute;
+    width: 437px;
+    height: 425px;
+    top: 325px;
+    left: 560px;
+}
+
+.plans-page .ellipse-2 {
+    position: absolute;
+    width: 325px;
+    height: 328px;
+    top: 0;
+    left: 0;
+    background-color: #ff89d8;
+    border-radius: 162.5px/164px;
+}
+
+.plans-page .glassmorphism {
+    position: absolute;
+    width: 100%;
+    height: 1027px;
+    top: 28px;
+    left: 32px;
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: transparent;
+    backdrop-filter: blur(50px) brightness(100%);
+    -webkit-backdrop-filter: blur(50px) brightness(100%);
+    border-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.1)) 1;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.1) 100%);
+}
+
+.plans-page .plans {
+    position: absolute;
+    width: 991px;
+    height: 764px;
+    top: 164px;
+    left: 308px;
+}
+
+.plans-page .plan-PRO {
+    width: 451px;
+    height: 728px;
+    left: 22px;
+    position: absolute;
+    top: 22px;
+}
+
+.plans-page .plan-CLASSIC {
+    width: 465px;
+    height: 736px;
+    left: 521px;
+    position: absolute;
+    top: 22px;
+}
+.box {
+width: 307px;
+height: 331px;
+}
+.box .ellipse {
+position: fixed;
+width: 307px;
+height: 331px;
+top: 0;
+left: 0;
+background-color: #93c3ff;
+border-radius: 153.5px/165.5px;
+}
+.box {
+width: 572px;
+height: 569px;
+}
+.box .rectangle {
+position: fixed;
+width: 427px;
+height: 381px;
+top: 0;
+left: 0;
+background-color: #1967ff;
+transform: rotate(41.91deg);
+}
+.box {
+    width: 422px;
+    height: 410px;
+}
+
+.box .ellipse {
+    position: fixed;
+    width: 422px;
+    height: 410px;
+    top: 0;
+    left: 0;
+    background-color: #2d4086;
+    border-radius: 211px/205px;
+}
+.box {
+    width: 729px;
+    height: 729px;
+}
+
+.box .polygon {
+    position: fixed;
+    width: 437px;
+    height: 425px;
+    top: 0;
+    left: 0;
+}
+.box {
+    width: 325px;
+    height: 328px;
+}
+
+.box .ellipse {
+    position: fixed;
+    width: 325px;
+    height: 328px;
+    top: 0;
+    left: 0;
+    background-color: #ff89d8;
+    border-radius: 162.5px/164px;
+}
+.glassmorphism {
+    width: 1542px;
+    height: 1027px;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: transparent;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0.1) 100%);
+}
+.plans {
+    position: relative;
+    width: 991px;
+    height: 764px;
+}
+
+.plans .plan-PRO {
+    width: 451px;
+    height: 728px;
+    left: 22px;
+    position: absolute;
+    top: 22px;
+}
+
+.plans .plan-CLASSIC {
+    width: 465px;
+    height: 736px;
+    left: 521px;
+    position: absolute;
+    top: 22px;
+}
+.plan-PRO {
+    position: relative;
+    width: 451px;
+    height: 728px;
+    border-radius: 10px 5px 5px 50px;
+    overflow: hidden;
+    border-right-width: 5px;
+    border-right-style: solid;
+    border-bottom-width: 5px;
+    border-bottom-style: solid;
+    border-color: transparent;
+    background: linear-gradient(180deg, rgb(35, 54, 128) 100%, rgba(238, 246, 255, 0) 100%);
+}
+
+.plan-PRO .space-between {
+    position: absolute;
+    width: 403px;
+    height: 3px;
+    top: 350px;
+    left: 24px;
+    background-color: #eef6ff;
+    border-radius: 10px;
+}
+
+.plan-PRO .tre-conseill-par-ta {
+    position: absolute;
+    width: 401px;
+    top: 359px;
+    left: 26px;
+    font-family: "Inria Sans-Light", Helvetica;
+    font-weight: 300;
+    color: #eef6ff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-PRO .price {
+    position: absolute;
+    width: 283px;
+    height: 92px;
+    top: 480px;
+    left: 84px;
+}
+
+.plan-PRO .overlap-group {
+    position: absolute;
+    width: 120px;
+    height: 87px;
+    top: -3px;
+    left: 27px;
+}
+
+.plan-PRO .text-wrapper {
+    position: absolute;
+    width: 79px;
+    top: 3px;
+    left: 41px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 80px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.plan-PRO .div {
+    position: absolute;
+    width: 49px;
+    top: 0;
+    left: 0;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-PRO .text-wrapper-2 {
+    position: absolute;
+    width: 127px;
+    top: 49px;
+    left: 148px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-PRO .bouton-subscribe {
+    position: absolute;
+    width: 380px;
+    height: 76px;
+    top: 609px;
+    left: 29px;
+    border-radius: 90px;
+    overflow: hidden;
+    backdrop-filter: blur(200px) brightness(100%);
+    -webkit-backdrop-filter: blur(200px) brightness(100%);
+}
+
+.plan-PRO .text-wrapper-3 {
+    position: absolute;
+    width: 248px;
+    top: 15px;
+    left: 66px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-PRO .overlap {
+    position: absolute;
+    width: 499px;
+    height: 401px;
+    top: -112px;
+    left: -130px;
+}
+
+.plan-PRO .ellipse-invisible {
+    position: absolute;
+    width: 496px;
+    height: 350px;
+    top: 48px;
+    left: 2px;
+    border-radius: 247.86px/175.19px;
+    transform: rotate(-0.49deg);
+    background: linear-gradient(180deg, rgb(255, 255, 255) 41.67%, rgb(238, 246, 255) 99.99%, rgba(35, 54, 128, 0) 100%);
+}
+
+.plan-PRO .ellipse-little-blue {
+    position: absolute;
+    width: 402px;
+    height: 319px;
+    top: 0;
+    left: 3px;
+    border-radius: 201px/159.5px;
+    background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(238, 246, 255) 57.29%);
+}
+
+.plan-PRO .back-view-of-two {
+    position: absolute;
+    width: 314px;
+    height: 197px;
+    top: 112px;
+    left: 130px;
+}
+
+.plan-PRO .text-wrapper-4 {
+    position: absolute;
+    width: 158px;
+    top: 314px;
+    left: 146px;
+    background: linear-gradient(180deg, rgb(51, 105, 163) 0%, rgb(238, 246, 255) 100%);
+    -webkit-background-clip: text !important;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+    font-family: "Sora-Regular", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 70px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+.plan-CLASSIC {
+    position: relative;
+    width: 457px;
+    height: 728px;
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 5px 10px 50px 5px;
+    overflow: hidden;
+    background: linear-gradient(180deg, rgba(35, 54, 128, 0.95) 32.97%, rgba(238, 246, 255, 0) 100%);
+}
+
+.plan-CLASSIC .overlap {
+    position: absolute;
+    width: 499px;
+    height: 380px;
+    top: -96px;
+    left: 109px;
+}
+
+.plan-CLASSIC .ellipse-invisible {
+    position: absolute;
+    width: 496px;
+    height: 350px;
+    top: 18px;
+    left: 2px;
+    border-radius: 247.86px/175.19px;
+    transform: rotate(-0.49deg);
+    background: linear-gradient(180deg, rgb(255, 255, 255) 41.67%, rgb(238, 246, 255) 99.99%, rgba(35, 54, 128, 0) 100%);
+}
+
+.plan-CLASSIC .ellipse-little-blue {
+    position: absolute;
+    width: 402px;
+    height: 319px;
+    top: 0;
+    left: 62px;
+    border-radius: 201px/159.5px;
+    background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(238, 246, 255) 57.29%);
+}
+
+.plan-CLASSIC .text-wrapper {
+    position: absolute;
+    width: 339px;
+    top: 298px;
+    left: 3px;
+    background: linear-gradient(180deg, rgb(51, 105, 163) 0%, rgb(238, 246, 255) 100%);
+    -webkit-background-clip: text !important;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+    font-family: "Sora-Regular", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 70px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.plan-CLASSIC .friends-gathered-to {
+    position: absolute;
+    width: 225px;
+    height: 186px;
+    top: 98px;
+    left: 117px;
+}
+
+.plan-CLASSIC .space-between {
+    position: absolute;
+    width: 403px;
+    height: 3px;
+    top: 350px;
+    left: 24px;
+    background-color: #eef6ff;
+    border-radius: 10px;
+}
+
+.plan-CLASSIC .tre-conseill-par-ta {
+    position: absolute;
+    width: 401px;
+    top: 364px;
+    left: 26px;
+    font-family: "Inria Sans-Light", Helvetica;
+    font-weight: 300;
+    color: #eef6ff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-CLASSIC .price {
+    position: absolute;
+    width: 283px;
+    height: 92px;
+    top: 480px;
+    left: 84px;
+}
+
+.plan-CLASSIC .overlap-group {
+    position: absolute;
+    width: 182px;
+    height: 91px;
+    top: -6px;
+    left: 87px;
+}
+
+.plan-CLASSIC .div {
+    position: absolute;
+    width: 79px;
+    top: 0;
+    left: 0;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 80px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.plan-CLASSIC .text-wrapper-2 {
+    position: absolute;
+    width: 127px;
+    top: 49px;
+    left: 55px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-CLASSIC .text-wrapper-3 {
+    position: absolute;
+    width: 49px;
+    top: -1px;
+    left: 38px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.plan-CLASSIC .bouton-subscribe {
+    position: absolute;
+    width: 380px;
+    height: 76px;
+    top: 609px;
+    left: 29px;
+    border-radius: 90px;
+    overflow: hidden;
+}
+
+.plan-CLASSIC .text-wrapper-4 {
+    position: absolute;
+    width: 248px;
+    top: 15px;
+    left: 66px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.box {
+    width: 403px;
+    height: 3px;
+}
+
+.box .space-between {
+    position: fixed;
+    width: 403px;
+    height: 3px;
+    top: 0;
+    left: 0;
+    background-color: #eef6ff;
+    border-radius: 10px;
+}
+.label {
+    width: 401px;
+    height: 116px;
+}
+
+.label .tre-conseill-par-ta {
+    position: fixed;
+    width: 401px;
+    top: 0;
+    left: 0;
+    font-family: "Inria Sans-Light", Helvetica;
+    font-weight: 300;
+    color: #eef6ff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.price {
+    position: relative;
+    width: 283px;
+    height: 92px;
+}
+
+.price .overlap-group {
+    position: absolute;
+    width: 120px;
+    height: 87px;
+    top: -3px;
+    left: 27px;
+}
+
+.price .text-wrapper {
+    position: absolute;
+    width: 79px;
+    top: 3px;
+    left: 41px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 80px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.price .div {
+    position: absolute;
+    width: 49px;
+    top: 0;
+    left: 0;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.price .text-wrapper-2 {
+    position: absolute;
+    width: 127px;
+    top: 49px;
+    left: 148px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.bouton-subscribe {
+    position: relative;
+    width: 380px;
+    height: 76px;
+    background-color: #93c3ff80;
+    border-radius: 90px;
+    overflow: hidden;
+}
+
+.bouton-subscribe .text-wrapper {
+    position: absolute;
+    width: 248px;
+    top: 15px;
+    left: 66px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.box {
+    width: 499px;
+    height: 355px;
+}
+
+.box .ellipse-invisible {
+    position: fixed;
+    width: 496px;
+    height: 350px;
+    top: 0;
+    left: 0;
+    border-radius: 247.86px/175.19px;
+    transform: rotate(-0.49deg);
+    background: linear-gradient(180deg, rgb(255, 255, 255) 41.67%, rgb(238, 246, 255) 99.99%, rgba(35, 54, 128, 0) 100%);
+}
+.box {
+    width: 402px;
+    height: 319px;
+}
+
+.box .ellipse-little-blue {
+    position: fixed;
+    width: 402px;
+    height: 319px;
+    top: 0;
+    left: 0;
+    border-radius: 201px/159.5px;
+    background: linear-gradient(180deg, rgb(255, 255, 255) 0%, rgb(238, 246, 255) 57.29%);
+}
+.image {
+    width: 320px;
+    height: 204px;
+}
+
+.image .back-view-of-two {
+    position: fixed;
+    width: 314px;
+    height: 197px;
+    top: 0;
+    left: 0;
+}
+.label {
+    width: 158px;
+    height: 77px;
+}
+
+.label .text-wrapper {
+    position: fixed;
+    width: 158px;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180deg, rgb(51, 105, 163) 0%, rgb(238, 246, 255) 100%);
+    -webkit-background-clip: text !important;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-fill-color: transparent;
+    font-family: "Sora-Regular", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 70px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.priceNumber {
+    width: 85px;
+    height: 84px;
+    position: absolute;
+    margin-left: 30%;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 80px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.priceNumber2 {
+    width: 85px;
+    height: 84px;
+    margin-left: 80%;
+    position: absolute;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 80px;
+    letter-spacing: 0;
+    line-height: normal;
+    white-space: nowrap;
+}
+
+.dollar {
+    width: 49px;
+    height: 61px;
+    position: absolute;
+    margin-left: -15px;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.dollar2 {
+    width: 49px;
+    height: 61px;
+    margin-left: 80px;
+    position: absolute;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 50px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.label {
+    width: 127px;
+    height: 42px;
+}
+
+.label .text-wrapper {
+    position: fixed;
+    width: 127px;
+    top: 0;
+    left: 0;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    letter-spacing: 0;
+    line-height: normal;
+}
+.label {
+    width: 248px;
+    height: 43px;
+}
+
+.label .text-wrapper {
+    position: fixed;
+    width: 248px;
+    top: 0;
+    left: 0;
+    font-family: "Inria Sans-Bold", Helvetica;
+    font-weight: 700;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
