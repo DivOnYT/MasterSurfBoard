@@ -16,3 +16,8 @@ declare module '*.png' {
     const pngPath: string;
     export default pngPath;
 }
+
+declare module '*.tsx' {
+    const tsxPath: string;
+    export default tsxPath;
+}
