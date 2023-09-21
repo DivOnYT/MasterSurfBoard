@@ -1,15 +1,16 @@
+// @ts-ignore
 import React, {Component, useState} from 'react';
 import './App.css';
 import {Routes, Route} from 'react-router-dom';
-import HomePage from './Pages/HomePage/HomePage.tsx';
-import Page404 from './Pages/Page404/Page404.tsx'
-import BeginnerPage from './Pages/Beginner/Beginner.tsx';
-import Videos from './Pages/Videos/Videos.tsx';
-import About from './Pages/About/About.tsx';
-import NavBar from "./Components/shared/NavBar/NavBar.tsx";
-import Footer from "./Components/shared/Footer/Footer.tsx";
-import PlansPage from "./Pages/Plans/Plans.tsx";
-import VideosPage from "./Pages/Videos/Videos.tsx";
+import HomePage from './Pages/HomePage/HomePage'
+import Page404 from './Pages/Page404/Page404'
+import BeginnerPage from './Pages/Beginner/Beginner'
+import Videos from './Pages/Videos/Videos'
+import About from './Pages/About/About'
+import NavBar from "./Components/shared/NavBar/NavBar"
+import Footer from "./Components/shared/Footer/Footer"
+import PlansPage from "./Pages/Plans/Plans"
+import VideosPage from "./Pages/Videos/Videos"
 
 
 const App = () => {
