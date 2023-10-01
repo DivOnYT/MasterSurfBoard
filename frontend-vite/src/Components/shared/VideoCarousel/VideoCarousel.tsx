@@ -5,11 +5,11 @@ import Slider from 'react-slick';
 
 //Importing Resources
 import './VideoCarousel.css';
-import Vid1 from "../../../Resources/Videos/Vid1.mp4";
-import Vid2 from "../../../Resources/Videos/Vid2.mp4";
 import User from '../../../Resources/Icons/icon 2.png'
 import Img1 from "../../../Resources/Images/screeen 1.png"
 import Img2 from "../../../Resources/Images/screeen 1.png"
+import Vid1 from "../../../Resources/Videos/Vid1.mp4";
+import Vid2 from "../../../Resources/Videos/Vid2.mp4";
 
 class VideoCarousel extends Component {
     render() {
@@ -63,13 +63,13 @@ class VideoCarousel extends Component {
 
         const settings = {
             dots: false,
-            initialSlide: 0,
             infinite: false,
-            speed: 100,
             slidesToShow: 1,
             slidesToScroll: 1,
-            vertical: true, // Active le défilement vertical
-            verticalSwiping: true, // Active le défilement vertical par balayage
+            vertical: true,
+            verticalSwiping: true,
+            initialSlide: 0,
+            speed: 100,
             swipeToSlide: true, // Permet de faire glisser pour passer à la diapositive suivante
             arrows: false, // Masque les flèches de navigation (vous pouvez les activer si nécessaire)
         };
@@ -78,9 +78,9 @@ class VideoCarousel extends Component {
             <>
                 <Slider {...settings}>
                     {videoProperties.map((videoObj) => {
-                        return (
-                            <Video key={videoObj.id} data={videoObj}/>
-                        );
+                            return (
+                                <Video key={videoObj.id} data={videoObj}/>
+                            );
 
                         }
                     )}

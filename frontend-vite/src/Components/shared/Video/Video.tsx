@@ -15,9 +15,23 @@ import ReplyAll from '../../../Resources/Icons/Reply All Arrow.png'
 import star from '../../../Resources/Icons/Star.png'
 import Logo from '../../../Resources/Icons/surboard 1.svg'
 import Upload from '../../../Resources/Icons/Upload.png'
+import Vid1 from "../../../Resources/Videos/Test.mp4"
 
 const Video = (data: any) => {
-    const { id, avatar, description, source, imgBack, user, stars, likes, comments, postedDate, postedHour, answers } = data.data
+    const {
+        id,
+        avatar,
+        description,
+        source,
+        imgBack,
+        user,
+        stars,
+        likes,
+        comments,
+        postedDate,
+        postedHour,
+        answers
+    } = data.data
 
     const maxDescriptionSize = 16;
 
@@ -37,6 +51,8 @@ const Video = (data: any) => {
 
     const [isStars, setIsStars] = React.useState(initializeNotes(stars))
 
+    const [VideoPlaying, SetVideoPlaying] = React.useState(false);
+
 
     const roundDecimal = (nombre: any, precision: any) => {
         /*
@@ -45,7 +61,7 @@ const Video = (data: any) => {
           -> 1.5 M de likes
          */
         const nbrStr = nombre.toString()
-        const nbr = parseFloat(nbrStr.slice(0, nbrStr.length-precision+1))
+        const nbr = parseFloat(nbrStr.slice(0, nbrStr.length - precision + 1))
         const tmp = Math.pow(10, -1);
         return nbr * tmp;
     }
@@ -57,7 +73,7 @@ const Video = (data: any) => {
         likes = parseFloat(likes)
         if (likes >= 1_000_000) {
             return roundDecimal(likes, 6).toString() + " M"
-        } else if ( likes >= 1_000) {
+        } else if (likes >= 1_000) {
             return roundDecimal(likes, 3).toString() + " K"
         }
         return likes
@@ -71,7 +87,7 @@ const Video = (data: any) => {
         return description
     }
 
-    const getAnswers = (answers:any) => {
+    const getAnswers = (answers: any) => {
         return answers.length.toString() + " Answers"
     }
 
@@ -89,9 +105,25 @@ const Video = (data: any) => {
         return difference;
     };
 
+    const pauseVideo = () => {
+        SetVideoPlaying(!VideoPlaying)
+    }
 
     return (
-        <div className="scroll-frame">
+        <div className="scroll-frame" onClick={pauseVideo}>
+            <ReactPlayer
+                url={Vid1}
+                controls={false}
+                playing={VideoPlaying}
+                width={"100%"}
+                height={"100%"}
+                className={"imgBack"}
+                preload ={"auto"}
+                onReady={() => console.log('onReady')}
+                onStart={() => console.log('onStart')}
+            />
+
+
             <div className={'VideoImg'}></div>
             <div className="overlap-group">
                 <div className="interactions">
@@ -142,6 +174,6 @@ const Video = (data: any) => {
             </div>
         </div>
     );
-}
+};
 
 export default Video;
