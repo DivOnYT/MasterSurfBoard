@@ -3,6 +3,7 @@
 import {Link} from "react-router-dom";
 import React, {useEffect} from "react";
 import ReactPlayer from "react-player";
+import { formatDistanceToNow, parse } from "date-fns"; // Importez la fonction formatDistanceToNow
 import './Video.css';
 
 import favorite from '../../../Resources/Icons/Favorite.svg'
@@ -16,8 +17,7 @@ import Logo from '../../../Resources/Icons/surboard 1.svg'
 import Upload from '../../../Resources/Icons/Upload.png'
 
 const Video = (data: any) => {
-    const { id, avatar, description, source, user, stars, likes, comments, postedDate, postedHour, answers } = data.data
-    console.log(data.data)
+    const { id, avatar, description, source, imgBack, user, stars, likes, comments, postedDate, postedHour, answers } = data.data
 
     const maxDescriptionSize = 16;
 
@@ -26,12 +26,10 @@ const Video = (data: any) => {
         const roundedStars = Math.round(stars);
         const newIsStars = {};
         for (let i = 0; i < 5; i++) {
-            console.log(i)
             newIsStars[i] = false;
         }
 
         for (let i = 0; i < roundedStars; i++) {
-            console.log(i)
             newIsStars[i] = true;
         }
         return newIsStars
@@ -73,6 +71,24 @@ const Video = (data: any) => {
         return description
     }
 
+    const getAnswers = (answers:any) => {
+        return answers.length.toString() + " Answers"
+    }
+
+    const getDate = (postedDate: string, postedHour: string) => {
+        // Analysez les chaînes de date et d'heure en objets Date
+        const parsedDate = parse(postedDate, "dd/MM/yyyy", new Date());
+        const parsedHour = parse(postedHour, "HH:mm", new Date());
+
+        // Combinez les objets Date en une seule date avec l'heure
+        const postedDateTime = new Date(parsedDate.getFullYear(), parsedDate.getMonth(), parsedDate.getDate(), parsedHour.getHours(), parsedHour.getMinutes());
+
+        // Obtenez la différence entre la date actuelle et la date de publication
+        const difference = formatDistanceToNow(postedDateTime, {addSuffix: true, includeSeconds: true});
+
+        return difference;
+    };
+
 
     return (
         <div className="scroll-frame">
@@ -113,13 +129,13 @@ const Video = (data: any) => {
                     }
                     <Link to={'/videoId/answers'}>
                         <div className="answers">
-                            <div className="text-wrapper-4">1 Answer</div>
+                            <div className="text-wrapper-4">{getAnswers(answers)}</div>
                             <img className="reply-all-arrow" src={ReplyAll} alt={'ReplyAll'}/>
                         </div>
                     </Link>
                     <div className="uploaded">
                         <img className="upload" src={Upload} alt={'Upload'}/>
-                        <div className="text-wrapper-5">1 hour ago</div>
+                        <div className="text-wrapper-5">{getDate(postedDate, postedHour)}</div>
                     </div>
                 </div>
                 <div className="rectangle"></div>

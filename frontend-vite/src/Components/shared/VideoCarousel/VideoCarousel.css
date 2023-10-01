@@ -1,0 +1,17 @@
+/* VideoCarousel.css */
+.video-carousel-container {
+    width: 100%;
+    max-width: 600px; /* Ajustez la largeur selon vos préférences */
+    height: 400px; /* Ajustez la hauteur selon vos préférences */
+    overflow: hidden;
+    position: relative;
+    white-space: nowrap;
+}
+
+.video-carousel-container > * {
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease-in-out;
+    white-space: normal;
+}
