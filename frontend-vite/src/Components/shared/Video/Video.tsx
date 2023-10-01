@@ -1,0 +1,131 @@
+
+//Importing Resources
+import {Link} from "react-router-dom";
+import React, {useEffect} from "react";
+import ReactPlayer from "react-player";
+import './Video.css';
+
+import favorite from '../../../Resources/Icons/Favorite.svg'
+import Forward from '../../../Resources/Icons/Forward Arrow.png'
+import User from '../../../Resources/Icons/icon 2.png'
+import MoreOptions from '../../../Resources/Icons/More.png'
+import SpeechBubble from '../../../Resources/Icons/Speech Bubble.png'
+import ReplyAll from '../../../Resources/Icons/Reply All Arrow.png'
+import star from '../../../Resources/Icons/Star.png'
+import Logo from '../../../Resources/Icons/surboard 1.svg'
+import Upload from '../../../Resources/Icons/Upload.png'
+
+const Video = (data: any) => {
+    const { id, avatar, description, source, user, stars, likes, comments, postedDate, postedHour, answers } = data.data
+    console.log(data.data)
+
+    const maxDescriptionSize = 16;
+
+
+    const initializeNotes = (stars: any) => {
+        const roundedStars = Math.round(stars);
+        const newIsStars = {};
+        for (let i = 0; i < 5; i++) {
+            console.log(i)
+            newIsStars[i] = false;
+        }
+
+        for (let i = 0; i < roundedStars; i++) {
+            console.log(i)
+            newIsStars[i] = true;
+        }
+        return newIsStars
+    }
+
+    const [isStars, setIsStars] = React.useState(initializeNotes(stars))
+
+
+    const roundDecimal = (nombre: any, precision: any) => {
+        /*
+        Permet de faire des chiffres a virgule dans les likes et commentaires exemple:
+         -> 10.5 K de likes
+          -> 1.5 M de likes
+         */
+        const nbrStr = nombre.toString()
+        const nbr = parseFloat(nbrStr.slice(0, nbrStr.length-precision+1))
+        const tmp = Math.pow(10, -1);
+        return nbr * tmp;
+    }
+
+    const numberMaker = (likes: any) => {
+        /*
+        Permet de faire automatiquement le nombre de likes 10 K, 1 M, 656 etc
+         */
+        likes = parseFloat(likes)
+        if (likes >= 1_000_000) {
+            return roundDecimal(likes, 6).toString() + " M"
+        } else if ( likes >= 1_000) {
+            return roundDecimal(likes, 3).toString() + " K"
+        }
+        return likes
+    }
+
+    const makeDescription = (description: string) => {
+        /*
+        Permet de faire une description pas trop longue
+         */
+        description = description.slice(0, maxDescriptionSize) + " ..."
+        return description
+    }
+
+
+    return (
+        <div className="scroll-frame">
+            <div className={'VideoImg'}></div>
+            <div className="overlap-group">
+                <div className="interactions">
+                    <img className="favorite" src={favorite} alt={'Favorite'}/>
+                    <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'}/>
+                    <img className="forward-arrow" src={Forward} alt={'Forward arrow'}/>
+                    <img className="more" src={MoreOptions} alt={'MoreOptions'}/>
+                    <div className="text-wrapper">{numberMaker(likes)}</div>
+                    <div className="div">{numberMaker(comments)}</div>
+                </div>
+                <Link to={'/about'}>
+                    <img className="surboard" src={Logo} alt={'Logo'}/>
+                </Link>
+                <div className="user">
+                    <Link to={'/userId'}>
+                        <img className="icon" src={User} alt={'User Icon'}/>
+                        <div className="text-wrapper-3">{user.username}</div>
+                    </Link>
+                    <div className="text-wrapper-2">Follow</div>
+
+                    <p className="p">{makeDescription(description)}</p>
+
+                    <div className="ellipse"></div>
+                    {isStars[0] &&
+                      <Link to={'/videoId/review'}>
+                        <div className="notes">
+                          <img className={`${isStars[0] ? "hide-star" : "show-star"} star`} src={star} alt={'Star'}/>
+                          <img className={` ${isStars[1] ? "hide-star" : "show-star"} img`} src={star} alt={'Star'}/>
+                          <img className={` ${isStars[2] ? "hide-star" : "show-star"} star-2`} src={star} alt={'Star'}/>
+                          <img className={` ${isStars[3] ? "hide-star" : "show-star"} star-3`} src={star} alt={'Star'}/>
+                          <img className={`${isStars[4] ? "hide-star" : "show-star"} star-4 `} src={star} alt={'Star'}/>
+
+                        </div>
+                      </Link>
+                    }
+                    <Link to={'/videoId/answers'}>
+                        <div className="answers">
+                            <div className="text-wrapper-4">1 Answer</div>
+                            <img className="reply-all-arrow" src={ReplyAll} alt={'ReplyAll'}/>
+                        </div>
+                    </Link>
+                    <div className="uploaded">
+                        <img className="upload" src={Upload} alt={'Upload'}/>
+                        <div className="text-wrapper-5">1 hour ago</div>
+                    </div>
+                </div>
+                <div className="rectangle"></div>
+            </div>
+        </div>
+    );
+}
+
+export default Video;
