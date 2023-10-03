@@ -36,6 +36,7 @@
 }
 
 .favorite {
+    cursor: pointer;
     position: absolute;
     width: 50px;
     height: 50px;
@@ -297,10 +298,31 @@
     transition: width 0.2s ease-in-out, height 0.2s ease-in-out;
 }
 .favoriteLiked {
+    cursor: pointer;
     position: absolute;
     display: none;
     width: 50px;
     height: 50px;
     top: 84px;
     left: 11px;
+}
+
+.like {
+    cursor: pointer;
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    top: 90px;
+    left: 20px;
+    background-image: url("../../../Resources/Icons/favoriteAnim.png");
+    transform: translate(-50%, -50%);
+}
+.anim-like {
+    animation-name: anim-like;
+    animation-duration: 0.8s;
+    animation-timing-function: steps(28);
+}
+@keyframes anim-like {
+    from{background-position: left;}
+    to{background-position: right;}
 }

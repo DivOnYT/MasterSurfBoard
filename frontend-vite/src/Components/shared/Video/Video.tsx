@@ -115,6 +115,7 @@ const Video = (data: any) => {
     }
 
     const like = () => {
+        /*
         let favLiked = document.getElementsByClassName("favoriteLiked")[id-1];
         let fav = document.getElementsByClassName("favorite")[id-1];
         let liked = !isLiked
@@ -126,7 +127,23 @@ const Video = (data: any) => {
             favLiked.style.display = "block";
             fav.style.display = "none";
         }
-    }
+         */
+        let like = document.getElementsByClassName("like")[id - 1]
+        if (isLiked === false) {
+            like.classList.toggle('anim-like');
+            SetIsLiked(!isLiked)
+            like.style.backgroundPosition = 'right';
+        } else {
+            SetIsLiked((!isLiked))
+            like.style.backgroundPosition = 'left';
+        }
+        like.addEventListener('animationend', () => {
+            like.classList.toggle('anim-like');
+        });
+
+
+
+    };
 
     const progress = (data: any) => {
         const progressBar = document.getElementsByClassName("rectangle")[id-1]
@@ -164,8 +181,7 @@ const Video = (data: any) => {
             <div className={'VideoImg'}></div>
             <div className="overlap-group">
                 <div className="interactions">
-                    <img className={"favoriteLiked"} src={favoriteLiked} onClick={like}/>
-                    <img className="favorite" src={favorite} alt={'Favorite'} onClick={like}/>
+                    <div className={'like'} onClick={like}></div>
                     <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'}/>
                     <img className="forward-arrow" src={Forward} alt={'Forward arrow'}/>
                     <img className="more" src={MoreOptions} alt={'MoreOptions'}/>
