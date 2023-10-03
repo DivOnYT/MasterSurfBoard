@@ -1,4 +1,3 @@
-
 //Importing Resources
 import {Link} from "react-router-dom";
 import React, {useEffect} from "react";
@@ -15,7 +14,6 @@ import ReplyAll from '../../../Resources/Icons/Reply All Arrow.png'
 import star from '../../../Resources/Icons/Star.png'
 import Logo from '../../../Resources/Icons/surboard 1.svg'
 import Upload from '../../../Resources/Icons/Upload.png'
-import Vid1 from "../../../Resources/Videos/Test.mp4"
 
 const Video = (data: any) => {
     const {
@@ -52,6 +50,10 @@ const Video = (data: any) => {
     const [isStars, setIsStars] = React.useState(initializeNotes(stars))
 
     const [VideoPlaying, SetVideoPlaying] = React.useState(false);
+
+    const [Duration, SetDuration] = React.useState(0)
+
+    const maxWidth = 547
 
 
     const roundDecimal = (nombre: any, precision: any) => {
@@ -109,17 +111,32 @@ const Video = (data: any) => {
         SetVideoPlaying(!VideoPlaying)
     }
 
+    const progress = (data: any) => {
+        const progressBar = document.getElementsByClassName("rectangle")[id-1]
+
+        if (data.played == 1) {
+            progressBar.style.width = "0%";
+
+        }else{
+            progressBar.style.width = (data.played*maxWidth).toString()+"px"
+
+        }
+    };
+
     return (
         <div className="scroll-frame" onClick={pauseVideo}>
             <ReactPlayer
-                url={Vid1}
+                url={source}
                 controls={false}
                 playing={VideoPlaying}
+                onProgress={progress}
+                onDuration={SetDuration}
                 width={"100%"}
                 height={"100%"}
                 className={"imgBack"}
                 preload ={"auto"}
-                onReady={() => console.log('onReady')}
+                volume={0.5}
+                onReady={SetVideoPlaying}
                 onStart={() => console.log('onStart')}
             />
 
