@@ -6,6 +6,7 @@ import { formatDistanceToNow, parse } from "date-fns"; // Importez la fonction f
 import './Video.css';
 
 import favorite from '../../../Resources/Icons/Favorite.svg'
+import favoriteLiked from '../../../Resources/Icons/Favorite_liked.png'
 import Forward from '../../../Resources/Icons/Forward Arrow.png'
 import User from '../../../Resources/Icons/icon 2.png'
 import MoreOptions from '../../../Resources/Icons/More.png'
@@ -52,6 +53,8 @@ const Video = (data: any) => {
     const [VideoPlaying, SetVideoPlaying] = React.useState(false);
 
     const [Duration, SetDuration] = React.useState(0)
+
+    const [isLiked, SetIsLiked] = React.useState(false)
 
     const maxWidth = 547
 
@@ -111,6 +114,20 @@ const Video = (data: any) => {
         SetVideoPlaying(!VideoPlaying)
     }
 
+    const like = () => {
+        let favLiked = document.getElementsByClassName("favoriteLiked")[id-1];
+        let fav = document.getElementsByClassName("favorite")[id-1];
+        let liked = !isLiked
+        SetIsLiked(liked)
+        if (liked) {
+            favLiked.style.display = "none";
+            fav.style.display = "block";
+        } else {
+            favLiked.style.display = "block";
+            fav.style.display = "none";
+        }
+    }
+
     const progress = (data: any) => {
         const progressBar = document.getElementsByClassName("rectangle")[id-1]
 
@@ -124,32 +141,36 @@ const Video = (data: any) => {
     };
 
     return (
-        <div className="scroll-frame" onClick={pauseVideo}>
-            <ReactPlayer
-                url={source}
-                controls={false}
-                playing={VideoPlaying}
-                onProgress={progress}
-                onDuration={SetDuration}
-                width={"100%"}
-                height={"100%"}
-                className={"imgBack"}
-                preload ={"auto"}
-                volume={0.5}
-                onReady={SetVideoPlaying}
-                onStart={() => console.log('onStart')}
-            />
+        <div className="scroll-frame">
+            <div onClick={pauseVideo}>
+                <ReactPlayer
+
+                    url={source}
+                    controls={false}
+                    playing={VideoPlaying}
+                    onProgress={progress}
+                    onDuration={SetDuration}
+                    width={"100%"}
+                    height={"100%"}
+                    className={"imgBack"}
+                    preload={"auto"}
+                    volume={0.5}
+                    onReady={SetVideoPlaying}
+                    onStart={() => console.log('onStart')}
+                />
+            </div>
 
 
             <div className={'VideoImg'}></div>
             <div className="overlap-group">
                 <div className="interactions">
-                    <img className="favorite" src={favorite} alt={'Favorite'}/>
+                    <img className={"favoriteLiked"} src={favoriteLiked} onClick={like}/>
+                    <img className="favorite" src={favorite} alt={'Favorite'} onClick={like}/>
                     <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'}/>
                     <img className="forward-arrow" src={Forward} alt={'Forward arrow'}/>
                     <img className="more" src={MoreOptions} alt={'MoreOptions'}/>
                     <div className="text-wrapper">{numberMaker(likes)}</div>
-                    <div className="div">{numberMaker(comments)}</div>
+                    <div className="comments">{numberMaker(comments)}</div>
                 </div>
                 <Link to={'/about'}>
                     <img className="surboard" src={Logo} alt={'Logo'}/>

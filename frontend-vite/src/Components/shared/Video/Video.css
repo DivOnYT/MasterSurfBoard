@@ -81,7 +81,7 @@
     white-space: nowrap;
 }
 
-.div {
+.comments {
     position: absolute;
     width: 49px;
     top: 224px;
@@ -289,10 +289,18 @@
 .rectangle {
     position: absolute;
     width: 0px;
-    height: 8px;
-    top: 476px;
+    height: 12px;
+    top: 472px;
     left: 0;
     border-radius: 0px 50px 50px 0px;
     background: linear-gradient(180deg, rgba(35, 54, 128, 0.9) 0%, rgba(35, 54, 128, 0.75) 100%);
     transition: width 0.2s ease-in-out, height 0.2s ease-in-out;
+}
+.favoriteLiked {
+    position: absolute;
+    display: none;
+    width: 50px;
+    height: 50px;
+    top: 84px;
+    left: 11px;
 }
