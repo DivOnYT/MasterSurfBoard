@@ -310,16 +310,15 @@
 .like {
     cursor: pointer;
     position: absolute;
-    width: 70px;
-    height: 70px;
-    top: 90px;
-    left: 20px;
+    height: 100px;
+    width: 100px;
+    top: 60px;
+    left: -15px;
     background-image: url("../../../Resources/Icons/favoriteAnim.png");
-    transform: translate(-50%, -50%);
 }
 .anim-like {
     animation-name: anim-like;
-    animation-duration: 0.8s;
+    animation-duration: 0.5s;
     animation-timing-function: steps(28);
 }
 @keyframes anim-like {

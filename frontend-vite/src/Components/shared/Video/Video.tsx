@@ -159,7 +159,7 @@ const Video = (data: any) => {
 
     return (
         <div className="scroll-frame">
-            <div onClick={pauseVideo}>
+            <div onClick={pauseVideo} onDoubleClick={like}>
                 <ReactPlayer
 
                     url={source}
