@@ -4,6 +4,7 @@ import React, {useEffect} from "react";
 import ReactPlayer from "react-player";
 import { formatDistanceToNow, parse } from "date-fns"; // Importez la fonction formatDistanceToNow
 import './Video.css';
+import CommentSection from "../CommentSection/CommentSection";
 
 import favorite from '../../../Resources/Icons/Favorite.svg'
 import favoriteLiked from '../../../Resources/Icons/Favorite_liked.png'
@@ -55,6 +56,8 @@ const Video = (data: any) => {
     const [Duration, SetDuration] = React.useState(0)
 
     const [isLiked, SetIsLiked] = React.useState(false)
+
+    const [isCommentairesOpened, setCommentaireOpened] = React.useState(false)
 
     const maxWidth = 547
 
@@ -146,7 +149,7 @@ const Video = (data: any) => {
     };
 
     const progress = (data: any) => {
-        const progressBar = document.getElementsByClassName("rectangle")[id-1]
+        const progressBar = document.getElementsByClassName("progressBar")[id-1]
 
         if (data.played == 1) {
             progressBar.style.width = "0%";
@@ -157,8 +160,17 @@ const Video = (data: any) => {
         }
     };
 
+    useEffect(() => {
+        if (isCommentairesOpened) {
+            SetVideoPlaying(false)
+        }
+    }, [isCommentairesOpened]);
+
     return (
         <div className="scroll-frame">
+            {isCommentairesOpened &&
+                <CommentSection data={setCommentaireOpened}/>
+            }
             <div onClick={pauseVideo} onDoubleClick={like}>
                 <ReactPlayer
 
@@ -182,7 +194,7 @@ const Video = (data: any) => {
             <div className="overlap-group">
                 <div className="interactions">
                     <div className={'like'} onClick={like}></div>
-                    <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'}/>
+                    <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'} onClick={() => setCommentaireOpened(true)}/>
                     <img className="forward-arrow" src={Forward} alt={'Forward arrow'}/>
                     <img className="more" src={MoreOptions} alt={'MoreOptions'}/>
                     <div className="text-wrapper">{numberMaker(likes)}</div>
@@ -224,7 +236,7 @@ const Video = (data: any) => {
                         <div className="text-wrapper-5">{getDate(postedDate, postedHour)}</div>
                     </div>
                 </div>
-                <div className="rectangle"></div>
+                <div className="progressBar"></div>
             </div>
         </div>
     );

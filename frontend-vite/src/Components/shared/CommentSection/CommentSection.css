@@ -1,0 +1,42 @@
+.commentaires {
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    position: absolute;
+    bottom:15px;
+
+}
+
+.commentaires .div {
+    border: 5px solid;
+    border-color: #eef6ff;
+    width: 547px;
+    height: 673px;
+    position: relative;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 100px;
+    z-index:2;
+}
+
+.commentaires .rectangle-2 {
+    position: absolute;
+    width: 450px;
+    height: 8px;
+    top: 85px;
+    left: 49px;
+    background-color: #eef6ff;
+    border-radius: 60px;
+}
+
+.commentaires .closeComments {
+    cursor: pointer;
+    position: absolute;
+    width: 74px;
+    height: 8px;
+    top: 19px;
+    left: 237px;
+    background-color: #eef6ff;
+    border-radius: 60px;
+}
