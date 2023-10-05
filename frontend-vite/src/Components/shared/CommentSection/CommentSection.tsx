@@ -58,13 +58,15 @@ const CommentSection = ({data}: any) => {
     return (
         <div className={"commentaires"}>
             <div className={"div"}>
-                <div className={"rectangle-2"} ></div>
+                <div className={"rectangle-2"}></div>
                 <div className={"closeComments"} onClick={() => data(false)}></div>
-                {commentProperties.map((commentObj) => {
-                    return (
-                        <Comment key={commentObj.id} data={commentObj}/>
-                    );
-                })}
+                <div className={"CommentsList"}>
+                    {commentProperties.map((commentObj) => {
+                        return (
+                            <Comment key={commentObj.id} data={commentObj}/>
+                        );
+                    })}
+                </div>
             </div>
         </div>
     );

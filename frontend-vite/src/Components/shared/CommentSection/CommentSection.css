@@ -40,3 +40,13 @@
     background-color: #eef6ff;
     border-radius: 60px;
 }
+
+.CommentsList {
+    position: absolute;
+    background-color: #eef6ff;
+    top: 100px;
+    height: 575px;
+    width: 100%;
+    border-top-right-radius: 60px;
+    border-top-left-radius: 60px;
+}
