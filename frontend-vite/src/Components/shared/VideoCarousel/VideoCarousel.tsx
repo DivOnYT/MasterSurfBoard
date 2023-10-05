@@ -1,4 +1,4 @@
-import React, { Component } from 'react';
+import React, {Component, createRef, useEffect, useRef, useState} from 'react';
 import {Link} from "react-router-dom";
 import Video from "../Video/Video"
 import Slider from 'react-slick';
@@ -12,9 +12,7 @@ import Vid1 from "../../../Resources/Videos/Test.mp4";
 import Vid2 from "../../../Resources/Videos/Vid2.mp4";
 import Vid3 from "../../../Resources/Videos/Vid3.mp4";
 
-class VideoCarousel extends Component {
-    render() {
-
+const VideoCarousel = () => {
         const videoProperties = [
             {
                 id: 1,
@@ -75,20 +73,37 @@ class VideoCarousel extends Component {
             arrows: false, // Masque les flèches de navigation (vous pouvez les activer si nécessaire)
         };
 
+        const [swipe, setSwipe] = useState(null)
+
+        const [countSwipe, SetCountSwipe] = useState(1)
+
+        useEffect(() => {
+            if (swipe === 'up') {
+                SetCountSwipe(countSwipe+1)
+            } else if (swipe === 'down') {
+                SetCountSwipe(countSwipe-1)
+            }
+
+        }, [swipe]);
+
+
         return (
             <>
-                <Slider {...settings}>
+                <Slider {...settings} onSwipe={setSwipe}>
                     {videoProperties.map((videoObj) => {
-                            return (
-                                <Video key={videoObj.id} data={videoObj}/>
-                            );
+                        return (
+                            <Video key={videoObj.id} data={videoObj} countSwipe={countSwipe}/>
+
+                        );
 
                         }
                     )}
                 </Slider>
             </>
         );
-    }
-}
+
+
+
+};
 
 export default VideoCarousel;

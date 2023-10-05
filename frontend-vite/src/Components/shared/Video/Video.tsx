@@ -33,6 +33,8 @@ const Video = (data: any) => {
         answers
     } = data.data
 
+    const SwipeCount = data.countSwipe
+
     const maxDescriptionSize = 16;
 
 
@@ -60,6 +62,8 @@ const Video = (data: any) => {
     const [isCommentairesOpened, setCommentaireOpened] = React.useState(false)
 
     const maxWidth = 547
+
+    const [isReady, SetIsReady] = React.useState(false)
 
 
     const roundDecimal = (nombre: any, precision: any) => {
@@ -160,16 +164,32 @@ const Video = (data: any) => {
         }
     };
 
+    const onReady = () => {
+        if (!isReady){
+            SetIsReady(true)
+        }
+        console.log(isReady, "onready")
+    }
+
     useEffect(() => {
         if (isCommentairesOpened) {
-            SetVideoPlaying(false)
+            pauseVideo()
         }
     }, [isCommentairesOpened]);
 
+    useEffect(() => {
+        if (SwipeCount === id && isReady) {
+            SetVideoPlaying(true)
+        } else {
+            pauseVideo()
+        }
+    }, [SwipeCount]);
+
     return (
+
         <div className="scroll-frame">
             {isCommentairesOpened &&
-                <CommentSection data={setCommentaireOpened}/>
+              <CommentSection data={setCommentaireOpened}/>
             }
             <div onClick={pauseVideo} onDoubleClick={like}>
                 <ReactPlayer
@@ -184,7 +204,7 @@ const Video = (data: any) => {
                     className={"imgBack"}
                     preload={"auto"}
                     volume={0.5}
-                    onReady={SetVideoPlaying}
+                    onReady={onReady}
                     onStart={() => console.log('onStart')}
                 />
             </div>
@@ -194,7 +214,8 @@ const Video = (data: any) => {
             <div className="overlap-group">
                 <div className="interactions">
                     <div className={'like'} onClick={like}></div>
-                    <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'} onClick={() => setCommentaireOpened(true)}/>
+                    <img className="speech-bubble" src={SpeechBubble} alt={'SpeechBubble'}
+                         onClick={() => setCommentaireOpened(true)}/>
                     <img className="forward-arrow" src={Forward} alt={'Forward arrow'}/>
                     <img className="more" src={MoreOptions} alt={'MoreOptions'}/>
                     <div className="text-wrapper">{numberMaker(likes)}</div>
