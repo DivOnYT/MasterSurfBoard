@@ -168,7 +168,6 @@ const Video = (data: any) => {
         if (!isReady){
             SetIsReady(true)
         }
-        console.log(isReady, "onready")
     }
 
     useEffect(() => {
