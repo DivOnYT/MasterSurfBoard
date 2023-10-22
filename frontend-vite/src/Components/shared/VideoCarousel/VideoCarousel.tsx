@@ -10,11 +10,13 @@ import Img2 from "../../../Resources/Images/screeen 1.png"
 import Motivational from "../../../Resources/Videos/Vid3.mp4";
 import Vid2 from "../../../Resources/Videos/Vid2.mp4";
 import Vid3 from "../../../Resources/Videos/Motivation3.mp4";
+import Vid4 from "../../../Resources/Videos/Motivation2.mp4";
+import {act} from "react-dom/test-utils";
 
 const VideoCarousel = () => {
     const videoProperties = [
         {
-            id: 1,
+            id: 0,
             avatar: User,
             description: "Simple Video 1",
             source: Vid3,
@@ -36,7 +38,7 @@ const VideoCarousel = () => {
 
         },
         {
-            id: 2,
+            id: 1,
             avatar: User,
             description: "Simple Video 2",
             source: Vid2,
@@ -57,48 +59,104 @@ const VideoCarousel = () => {
             ]
 
         },
+        {
+            id: 2,
+            avatar: User,
+            description: "Vidéo Caca 1",
+            source: Vid3,
+            imgBack: null,
+            user: {
+                id: 3,
+                username: "Caca123"
+            },
+            stars: 3,
+            likes: 1_500,
+            comments: 200,
+            postedDate: "30/09/2023",
+            postedHour: "17:55",
+            answers: [
+                {
+                    user: "Me"
+                }
+            ]
+
+        },
+        {
+            id: 3,
+            avatar: User,
+            description: "Vidéo Caca 1",
+            source: Motivational,
+            imgBack: null,
+            user: {
+                id: 3,
+                username: "Caca123"
+            },
+            stars: 3,
+            likes: 1_500,
+            comments: 200,
+            postedDate: "30/09/2023",
+            postedHour: "17:55",
+            answers: [
+                {
+                    user: "Me"
+                }
+            ]
+
+        },
     ];
 
         const settings = {
             dots: false,
             infinite: false,
+            initialSlide: 0,
             slidesToShow: 1,
-            slidesToScroll: 1,
             vertical: true,
             verticalSwiping: true,
-            initialSlide: 0,
-            speed: 100,
+            speed: 50,
             swipeToSlide: true, // Permet de faire glisser pour passer à la diapositive suivante
             arrows: false, // Masque les flèches de navigation (vous pouvez les activer si nécessaire)
+            onSwipe: (value: any) => setSwipe(value),
         };
 
         const [swipe, setSwipe] = useState(null)
 
-        const [countSwipe, SetCountSwipe] = useState(1)
-
-        useEffect(() => {
-            if (swipe === 'up') {
-                SetCountSwipe(countSwipe+1)
-            } else if (swipe === 'down') {
-                SetCountSwipe(countSwipe-1)
-            }
-
-        }, [swipe]);
+        const [countSwipe, SetCountSwipe] = useState(settings.initialSlide)
 
 
-        return (
-            <>
-                <Slider {...settings} onSwipe={setSwipe}>
-                    {videoProperties.map((videoObj) => {
-                        return (
-                            <Video key={videoObj.id} data={videoObj} countSwipe={countSwipe}/>
-                        );
+    useEffect(() => {
+        if (swipe === 'up') {
+            SetCountSwipe(countSwipe+1);
+        } else if (swipe === 'down') {
+            SetCountSwipe(countSwipe-1);
+        }
+        setSwipe(null)
 
-                        }
-                    )}
+    }, [swipe]);
+
+    return (
+        <>
+            <div>
+                <Slider {...settings}>
+                    <Slider {...settings}>
+                        {videoProperties.map((videoObj) => {
+                                return (
+                                    <Video
+                                        key={videoObj.id}
+                                        data={videoObj}
+                                        countSwipe={countSwipe}
+                                        initialSlide={settings.initialSlide}
+                                    />
+                                );
+
+                            }
+                        )}
+                    </Slider>
+
                 </Slider>
-            </>
-        );
+            </div>
+        </>
+    );
+
 
 
 

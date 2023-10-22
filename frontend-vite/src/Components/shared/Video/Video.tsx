@@ -35,6 +35,8 @@ const Video = (data: any) => {
 
     const SwipeCount = data.countSwipe
 
+    const initialSlide = data.initialSlide
+
     const maxDescriptionSize = 16;
 
 
@@ -70,7 +72,7 @@ const Video = (data: any) => {
         /*
         Permet de faire des chiffres a virgule dans les likes et commentaires exemple:
          -> 10.5 K de likes
-          -> 1.5 M de likes
+          -> 1.5 M de likesialSlide: 2,
          */
         const nbrStr = nombre.toString()
         const nbr = parseFloat(nbrStr.slice(0, nbrStr.length - precision + 1))
@@ -118,6 +120,10 @@ const Video = (data: any) => {
     };
 
     const pauseVideo = () => {
+        SetVideoPlaying(false)
+    }
+
+    const changeStatus = () => {
         SetVideoPlaying(!VideoPlaying)
     }
 
@@ -135,7 +141,7 @@ const Video = (data: any) => {
             fav.style.display = "none";
         }
          */
-        let like = document.getElementsByClassName("like")[id - 1]
+        let like = document.getElementsByClassName("like")[id]
         if (isLiked === false) {
             like.classList.toggle('anim-like');
             SetIsLiked(!isLiked)
@@ -153,7 +159,7 @@ const Video = (data: any) => {
     };
 
     const progress = (data: any) => {
-        const progressBar = document.getElementsByClassName("progressBar")[id-1]
+        const progressBar = document.getElementsByClassName("progressBar")[id]
 
         if (data.played == 1) {
             progressBar.style.width = "0%";
@@ -165,7 +171,7 @@ const Video = (data: any) => {
     };
 
     const onReady = () => {
-        if (!isReady){
+        if (!isReady) {
             SetIsReady(true)
         }
     }
@@ -174,15 +180,20 @@ const Video = (data: any) => {
         if (isCommentairesOpened) {
             pauseVideo()
         }
+        else {
+            SetVideoPlaying(true)
+        }
     }, [isCommentairesOpened]);
 
+
+
     useEffect(() => {
-        if (SwipeCount === id && isReady) {
+        if (SwipeCount === id - initialSlide && isReady) {
             SetVideoPlaying(true)
         } else {
             pauseVideo()
         }
-    }, [SwipeCount]);
+    }, [SwipeCount, isReady]);
 
     return (
 
@@ -190,7 +201,7 @@ const Video = (data: any) => {
             {isCommentairesOpened &&
               <CommentSection data={setCommentaireOpened}/>
             }
-            <div onClick={pauseVideo} onDoubleClick={like}>
+            <div onClick={changeStatus} onDoubleClick={like}>
                 <ReactPlayer
 
                     url={source}
