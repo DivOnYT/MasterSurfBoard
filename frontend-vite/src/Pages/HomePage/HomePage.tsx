@@ -66,7 +66,7 @@ const HomePage = (data) => {
                                   Get Started in Seconds
                                   <br/>
                               </span>
-                              Install the Surf Extension in two clicks.
+                              Upload your Videos in 2 clicks.
                           </h2>
                       </div>
                   </div>
