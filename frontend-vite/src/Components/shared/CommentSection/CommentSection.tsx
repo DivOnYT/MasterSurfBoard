@@ -1,5 +1,5 @@
 import React, {Component, useEffect} from 'react';
-import Comment from "./Comment/Comment"
+import Comment from "../Comment/Comment"
 import "./CommentSection.css"
 
 import User from '../../../Resources/Icons/icon 2.png'
