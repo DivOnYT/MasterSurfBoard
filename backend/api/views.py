@@ -1,14 +1,28 @@
-from django.shortcuts import render
+from django.http import HttpResponse, JsonResponse
+from django.shortcuts import render, get_object_or_404
 from rest_framework import generics
 
 from django.apps import apps
 from .serializers import ApiSerializer, UsersSerializer, StarsSerializer, VideosSerializer, CommentsSerializer, CommentLikeSerializer, LikeSerializer
-from .models import Api, Users, Stars, Videos, Comments, CommentLike, Like
+from .models import Api, Users, Stars, Videos, Comments, CommentLike, Like, File
 
 from django.conf import settings
 from rest_framework.views import APIView
 from rest_framework.response import Response
 
+def upload_file(request):
+    if request.method == 'POST' and request.FILES['file']:
+        uploaded_file = request.FILES['file']
+        file = File(name=uploaded_file.name, content=uploaded_file.read())
+        file.save()
+        return JsonResponse({'message': 'File uploaded successfully'})
+    return render(request, 'upload_form.html')
+
+def download_file(request, file_id):
+    file = get_object_or_404(File, id=file_id)
+    response = HttpResponse(file.content, content_type='application/octet-stream')
+    response['Content-Disposition'] = f'attachment; filename="{file.name}"'
+    return response
 
 class ListApiModels(APIView):
     def get(self, request, format=None):

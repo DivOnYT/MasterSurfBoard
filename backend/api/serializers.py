@@ -1,5 +1,10 @@
 from rest_framework import serializers
-from .models import Api, Users, Stars, Videos, Comments, CommentLike, Like
+from .models import Api, Users, Stars, Videos, Comments, CommentLike, Like, File
+
+class FileSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = File
+        fields = '__all__'
 
 class ApiSerializer(serializers.ModelSerializer):
     class Meta:
