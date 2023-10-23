@@ -80,3 +80,35 @@
 .aboutMe h5 img {
     margin-left: 5px;
 }
+@media screen and (max-width: 767px) {
+    .TextAbout {
+        margin-left: 5px; /* Ajustez la marge selon vos préférences */
+        margin-right: 5px; /* Ajustez la marge selon vos préférences */
+    }
+
+    .aboutMe h1 {
+        font-size: 30px; /* Ajustez la taille de la police selon vos préférences */
+    }
+
+    .aboutMe h5 {
+        font-size: 18px; /* Ajustez la taille de la police selon vos préférences */
+        margin-bottom: 10px; /* Ajustez la marge selon vos préférences */
+    }
+
+    .ImgAboutMe {
+        margin: 5px; /* Ajustez la marge selon vos préférences */
+    }
+
+    .aboutMe h5 {
+        font-size: 16px; /* Ajustez la taille de la police selon vos préférences */
+    }
+
+    .aboutMe p {
+        font-size: 14px; /* Ajustez la taille de la police selon vos préférences */
+        margin-bottom: 20px; /* Ajustez la marge selon vos préférences */
+    }
+
+    .DonationImg {
+        max-width: 100%;
+    }
+}
