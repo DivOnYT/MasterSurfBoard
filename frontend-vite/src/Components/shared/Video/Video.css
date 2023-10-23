@@ -1,6 +1,6 @@
 .scroll-frame {
     position: relative;
-    width: 547px;
+    width: 576px;
     height: 988px;
     top: 15px;
     left: 30%;
@@ -32,7 +32,7 @@
     width: 89px;
     height: 467px;
     top: 0;
-    left: 458px;
+    left: 485px;
 }
 
 .favorite {
@@ -103,7 +103,7 @@
     width: 75px;
     height: 75px;
     top: 386px;
-    left: 456px;
+    left: 485px;
 }
 
 .user {
@@ -328,5 +328,5 @@
 }
 .imgBack {
     width:100%;
-    height: auto;
+    height: 100%;
 }

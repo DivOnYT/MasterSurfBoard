@@ -213,7 +213,7 @@ const Video = (data: any) => {
                     height={1024}
                     className={"imgBack"}
                     preload={"auto"}
-                    volume={0.5}
+                    volume={1}
                     onReady={onReady}
                     onStart={() => console.log('onStart')}
                 />
