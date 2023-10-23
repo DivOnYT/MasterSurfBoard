@@ -326,3 +326,7 @@
     from{background-position: left;}
     to{background-position: right;}
 }
+.imgBack {
+    max-width:100%;
+    height: auto;
+}

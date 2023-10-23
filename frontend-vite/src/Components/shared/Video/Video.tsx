@@ -209,8 +209,8 @@ const Video = (data: any) => {
                     playing={VideoPlaying}
                     onProgress={progress}
                     onDuration={SetDuration}
-                    width={"100%"}
-                    height={"100%"}
+                    width={576}
+                    height={1024}
                     className={"imgBack"}
                     preload={"auto"}
                     volume={0.5}
@@ -218,9 +218,6 @@ const Video = (data: any) => {
                     onStart={() => console.log('onStart')}
                 />
             </div>
-
-
-            <div className={'VideoImg'}></div>
             <div className="overlap-group">
                 <div className="interactions">
                     <div className={'like'} onClick={like}></div>
