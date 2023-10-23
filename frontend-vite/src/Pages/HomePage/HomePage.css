@@ -294,6 +294,13 @@
         line-height: 1em;
         margin-top: 20px;
     }
+    .BottomWave {
+        position: relative;
+        top:10px;
+        z-index: 2;
+    }
+
+
 
     /*   ACTIONS LORS DE L'AFFICHAGE DE LA NAVBAR  */
     /*.show-nav .Longboard {*/
