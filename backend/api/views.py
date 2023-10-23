@@ -10,7 +10,7 @@ from django.conf import settings
 from rest_framework.views import APIView
 from rest_framework.response import Response
 
-def upload_file(request):
+def upload_video(request):
     if request.method == 'POST' and request.FILES['file']:
         uploaded_file = request.FILES['file']
         file = File(name=uploaded_file.name, content=uploaded_file.read())
@@ -18,11 +18,12 @@ def upload_file(request):
         return JsonResponse({'message': 'File uploaded successfully'})
     return render(request, 'upload_form.html')
 
-def download_file(request, file_id):
+def download_video(request, file_id):
     file = get_object_or_404(File, id=file_id)
     response = HttpResponse(file.content, content_type='application/octet-stream')
     response['Content-Disposition'] = f'attachment; filename="{file.name}"'
     return response
+
 
 class ListApiModels(APIView):
     def get(self, request, format=None):

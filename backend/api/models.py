@@ -35,7 +35,6 @@ class Videos(models.Model):
     source = models.BinaryField()
     back_src = models.BinaryField()
     description = models.TextField()
-    size = models.IntegerField()
 
 
 class Comments(models.Model):
