@@ -1,7 +1,7 @@
-/* VideoCarousel.css */
+/* Styles communs pour les deux tailles d'écran */
 .video-carousel-container {
     width: 100%;
-    max-width: 600px; /* Ajustez la largeur selon vos préférences */
+    max-width: 600px; /* Ajustez la largeur maximale selon vos préférences */
     height: 400px; /* Ajustez la hauteur selon vos préférences */
     overflow: hidden;
     position: relative;

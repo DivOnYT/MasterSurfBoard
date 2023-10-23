@@ -138,6 +138,42 @@ h4 {
         background-color: #132671;
         transition: all .8s ease-out;
     }
+
+/* Burger Button Mobile */
+@media screen and (max-width: 767px) {
+    .navbar {
+        padding: 0.5rem; /* Ajuster la marge intérieure pour économiser de l'espace */
+    }
+
+    .navbar_links {
+        display: none; /* Masquer la liste des liens en mode mobile */
+        flex-direction: column;
+        position: fixed;
+        top: 75px; /* Éviter de chevaucher la barre de navigation */
+        right: 0;
+        background-color: #132671;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-in;
+    }
+
+    .navbar_burger {
+        display: block; /* Afficher le bouton de menu burger en mode mobile */
+    }
+
+    .navBarLink {
+        padding: 1rem; /* Espacement entre les liens mobiles */
+        margin: 0; /* Supprimer la marge horizontale */
+        color: #fff;
+        text-align: center;
+    }
+
+    /* Ajout de styles pour le menu burger lorsqu'il est activé */
+    .navbar.active .navbar_links {
+        max-height: 100vh;
+    }
+}
     /*.show-nav .navbar_links {*/
     /*    width: 100vw;*/
     /*    right:0;*/

@@ -3,7 +3,6 @@
     width: 100%;
     height: 137px;
     background-color: #00073c;
-    border-radius: 20px 20px 0 0;
     overflow: hidden;
 }
 
@@ -197,4 +196,64 @@
     float: right;
     margin-right: 30px;
     object-fit: cover;
+}
+/* Styles communs pour les deux tailles d'écran */
+
+/* ... (Styles existants) ... */
+
+/* Media Query pour les écrans de largeur maximale de 767 pixels (par exemple) */
+@media screen and (max-width: 767px) {
+    .footer {
+        height: auto; /* Ajustez la hauteur en fonction du contenu */
+        border-radius: 0; /* Supprimez la bordure arrondie en bas */
+        text-align: center; /* Centrez le contenu */
+        display: block;
+        justify-content: flex-start;
+        flex-direction: column;
+    }
+
+    .footer .surfmaster-tous, .space-between, .footer .footer .div, .footer .text-wrapper, .footer .text-wrapper-2, .footer .text-wrapper-3, .footer .p, .footer .text-wrapper-4, .footer .text-wrapper-5, .footer .text-wrapper-6, .footer {
+        position: relative; /* Supprimez les positions absolues */
+        width: auto; /* Ajustez la largeur en fonction du contenu */
+        height: auto; /* Ajustez la hauteur en fonction du contenu */
+        top: auto; /* Supprimez la position top */
+        left: auto; /* Supprimez la position left */
+        transform: none; /* Supprimez toute transformation */
+        margin: 10px auto; /* Ajoutez une marge pour espacer les éléments */
+        display: block; /* Utilisez le flux normal */
+    }
+    .overlap-group {
+        width: auto;
+        height: auto;
+        position: relative;
+        display: block;
+        justify-content: flex-start;
+        flex-direction: column;
+        left: auto;
+        top: auto;
+        margin: 10px auto;
+    }
+    .surfboard, .element  {
+        position: relative; /* Supprimez les positions absolues */
+        left: 13px;
+        top: auto; /* Supprimez la position top */
+        transform: none; /* Supprimez toute transformation */
+        margin: 10px auto; /* Ajoutez une marge pour espacer les éléments */
+        display: block; /* Utilisez le flux normal */
+    }
+
+    .footer .div {
+        transform: none; /* Supprimez la transformation de rotation */
+    }
+
+    .footer .element {
+        left: auto; /* Supprimez la position left */
+        transform: none; /* Supprimez toute transformation */
+        margin: 0; /* Supprimez la marge */
+    }
+
+    .footer .mytiktok, .footer .myinsta, .footer .discord-icon {
+        display: inline-block; /* Utilisez le flux en ligne */
+        margin: 10px; /* Ajoutez une marge entre les icônes */
+    }
 }
