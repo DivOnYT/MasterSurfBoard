@@ -1,0 +1,4 @@
+django
+djangorestapi
+urllib3
+requests
