@@ -1,4 +1,4 @@
 django
-djangorestapi
+djangorestframework
 urllib3
 requests
