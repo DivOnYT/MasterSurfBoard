@@ -33,6 +33,7 @@ const Video = (data: any) => {
         answers
     } = data.data
 
+
     const SwipeCount = data.countSwipe
 
     const initialSlide = data.initialSlide

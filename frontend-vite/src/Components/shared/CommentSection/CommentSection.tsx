@@ -10,7 +10,7 @@ const CommentSection = ({data}: any) => {
 
     const commentProperties = [
         {
-            id: 1,
+            id: 0,
             comment: "Commentaire 1",
             likes: 10_000,
             user: {
@@ -32,7 +32,7 @@ const CommentSection = ({data}: any) => {
 
         },
         {
-            id: 2,
+            id: 1,
             comment: "Nul ce clip",
             likes: 200,
             user: {
