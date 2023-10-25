@@ -13,11 +13,8 @@ from .views import (
 
 urlpatterns = [
     path('', ListApiModels.as_view(), name='list-api-models'),
-
-
     path('download_video/<int:file_id>/', download_video, name='download_file'),
     path('upload_video/', upload_video, name='upload_file'),
-
     path('users/', UsersListCreateView.as_view(), name='user-list'),
     path('users/<int:pk>/', UsersDetailView.as_view(), name='user-detail'),
     path('stars/', StarsListCreateView.as_view(), name='stars-list'),
