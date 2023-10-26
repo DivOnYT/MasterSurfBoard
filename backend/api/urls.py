@@ -1,7 +1,6 @@
 from django.contrib import admin
 from django.urls import path, include
 from .views import (
-    ListApiModels,
     upload_video, download_video,
     UsersListCreateView, UsersDetailView,
     StarsListCreateView, StarsDetailView,
@@ -12,7 +11,6 @@ from .views import (
 )
 
 urlpatterns = [
-    path('', ListApiModels.as_view(), name='list-api-models'),
     path('download_video/<int:file_id>/', download_video, name='download_file'),
     path('upload_video/', upload_video, name='upload_file'),
     path('users/', UsersListCreateView.as_view(), name='user-list'),

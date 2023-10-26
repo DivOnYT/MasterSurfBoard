@@ -2,13 +2,9 @@ from django.db import models
 
 
 # Create your models here.
-
-class Api(models.Model):
-    pass
-
 class File(models.Model):
     id = models.AutoField(primary_key=True)
-    content = models.BinaryField()
+    content = models.FileField("../../Videos/")
 
 class Users(models.Model):
     Nom = models.CharField(max_length=255)
@@ -32,7 +28,6 @@ class Videos(models.Model):
     shared = models.IntegerField()
     postedHour = models.IntegerField()
     postedDate = models.IntegerField()
-    source = models.BinaryField()
     back_src = models.BinaryField()
     description = models.TextField()
 

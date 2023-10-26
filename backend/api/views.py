@@ -3,8 +3,8 @@ from django.shortcuts import render, get_object_or_404
 from rest_framework import generics
 
 from django.apps import apps
-from .serializers import ApiSerializer, UsersSerializer, StarsSerializer, VideosSerializer, CommentsSerializer, CommentLikeSerializer, LikeSerializer
-from .models import Api, Users, Stars, Videos, Comments, CommentLike, Like, File
+from .serializers import UsersSerializer, StarsSerializer, VideosSerializer, CommentsSerializer, CommentLikeSerializer, LikeSerializer
+from .models import Users, Stars, Videos, Comments, CommentLike, Like, File
 
 from django.conf import settings
 from rest_framework.views import APIView
@@ -23,27 +23,6 @@ def download_video(request, file_id):
     response = HttpResponse(file.content, content_type='application/octet-stream')
     response['Content-Disposition'] = f'attachment; filename="{file.name}"'
     return response
-
-
-class ListApiModels(APIView):
-    def get(self, request, format=None):
-        model_list = []
-
-        # Obtenez la liste de tous les modules Django enregistrés
-        installed_apps = apps.get_app_configs()
-
-        for app in installed_apps:
-            # Obtenez les noms de modèle de chaque module Django
-            models = app.get_models()
-            for model in models:
-                model_list.append(model.__name__)
-
-        # Vous pouvez mettre à jour d'autres champs de l'objet Api ici si nécessaire
-
-        # Créez une liste unique de modèles (éviter les doublons)
-        unique_model_list = list(set(model_list))
-
-        return Response(unique_model_list)
 
 class UsersListCreateView(generics.ListCreateAPIView):
     queryset = Users.objects.all()
