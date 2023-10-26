@@ -33,7 +33,29 @@ const CommentSection = ({data}: any) => {
         },
         {
             id: 1,
-            comment: "Nul ce clip",
+            comment: "Nul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clip",
+            likes: 200,
+            user: {
+                id: 1,
+                username: "AuDeDe",
+                avatar: User,
+                verified: false,
+                tags: [
+                    {
+                        "ProSurfer": false
+                    },
+                    {
+                        "LiteSurfer": true
+                    }
+                ]
+            },
+            postedDate: "30/09/2023",
+            postedHour: "17:40"
+
+        },
+        {
+            id: 2,
+            comment: "Nul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clipNul ce clip",
             likes: 200,
             user: {
                 id: 1,

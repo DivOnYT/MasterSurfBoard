@@ -33,6 +33,7 @@ const Video = (data: any) => {
         answers
     } = data.data
 
+    const [isPausedSlider, pauseSlider] = data.pauseSlider
 
     const SwipeCount = data.countSwipe
 
@@ -180,8 +181,10 @@ const Video = (data: any) => {
     useEffect(() => {
         if (isCommentairesOpened) {
             pauseVideo()
+            pauseSlider(false)
         }
         else {
+            pauseSlider(true)
             SetVideoPlaying(true)
         }
     }, [isCommentairesOpened]);
@@ -189,7 +192,7 @@ const Video = (data: any) => {
 
 
     useEffect(() => {
-        if (SwipeCount === id - initialSlide && isReady) {
+        if (SwipeCount === id - initialSlide && isReady && isCommentairesOpened == false) {
             SetVideoPlaying(true)
         } else {
             pauseVideo()

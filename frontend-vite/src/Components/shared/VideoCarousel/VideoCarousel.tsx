@@ -20,6 +20,8 @@ import naruto_citations from "../../../Resources/Videos/naruto_citations.mp4"
 import one_hundred from "../../../Resources/Videos/one_hundred.mp4"
 
 const VideoCarousel = () => {
+    const [isPausedSlider, pauseSlider] = React.useState(false)
+    console.log(isPausedSlider)
     const videoProperties = [
         {
             id: 0,
@@ -228,6 +230,7 @@ const VideoCarousel = () => {
             verticalSwiping: true,
             speed: 50,
             swipeToSlide: true, // Permet de faire glisser pour passer à la diapositive suivante
+            swipe: isPausedSlider,
             arrows: false, // Masque les flèches de navigation (vous pouvez les activer si nécessaire)
             onSwipe: (value: any) => setSwipe(value),
         };
@@ -235,6 +238,7 @@ const VideoCarousel = () => {
         const [swipe, setSwipe] = useState(null)
 
         const [countSwipe, SetCountSwipe] = useState(settings.initialSlide)
+
 
 
     useEffect(() => {
@@ -251,7 +255,7 @@ const VideoCarousel = () => {
         <>
             <div>
                 <Slider {...settings}>
-                    <Slider {...settings}>
+                    <Slider {...settings} >
                         {videoProperties.map((videoObj) => {
                                 return (
                                     <Video
@@ -259,6 +263,7 @@ const VideoCarousel = () => {
                                         data={videoObj}
                                         countSwipe={countSwipe}
                                         initialSlide={settings.initialSlide}
+                                        pauseSlider={[isPausedSlider, pauseSlider]}
                                     />
                                 );
 

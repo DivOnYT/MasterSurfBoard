@@ -1,40 +1,99 @@
-.Comment {
-    margin-top:20px;
-    margin-bottom:0;
-    margin-left: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    color: black;
+.frame-comment {
+  background-color: #eef6ff;
+  height: 119px;
+  position: relative;
+  width: 547px;
+  border-radius: 50px;
+
 }
 
-.UserSection {
-    margin-bottom:0;
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    text-align: center;
+.frame-comment .CommentAvatar {
+  height: 50px;
+  left: 16px;
+  object-fit: cover;
+  position: absolute;
+  top: 11px;
+  width: 50px;
 }
 
-.UserAvatar {
-    width:50px;
-    height: 50px;
-}
-.UserUsername {
-    margin-left: 2%;
-}
-
-.CommentSection {
-    margin-top: 0;
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    margin-left: 5%;
+.frame-comment .text-wrapper {
+  color: #4c535f;
+  font-family: "Sora-SemiBold", Helvetica;
+  font-size: 20px;
+  font-weight: 600;
+  height: 25px;
+  left: 76px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 23px;
+  width: 152px;
 }
 
-.CommentSectionHeart {
-    width: 25px;
-    height: 25px;
-    float: right;
-    margin-top: 2%;
+.frame-comment .overlap-group {
+  height: 60px;
+  left: 30px;
+  position: absolute;
+  top: 51px;
+  width: 466px;
+}
+
+.frame-comment .CommentText {
+  color: #000000;
+  font-family: "Manrope-Regular", Helvetica;
+  font-size: 15px;
+  font-weight: 400;
+  left: 0;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  width: 466px;
+}
+
+.frame-comment .heart {
+  height: 30px;
+  left: 472px;
+  object-fit: cover;
+  position: absolute;
+  top: 30px;
+  width: 30px;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.frame-comment .text-wrapper-2 {
+  color: #000000;
+  font-family: "Sora-Regular", Helvetica;
+  font-size: 14px;
+  font-weight: 400;
+  height: 28px;
+  left: 513px;
+  letter-spacing: 0;
+  line-height: 15.7px;
+  position: absolute;
+  text-align: center;
+  top: 23px;
+  width: 19px;
+}
+
+.frame-comment .verified-badge {
+  height: 30px;
+  left: 230px;
+  position: absolute;
+  top: 21px;
+  width: 30px;
+}
+
+.frame-comment .surfer-PRO-tag {
+  height: 30px;
+  left: 274px;
+  position: absolute;
+  top: 18px;
+  width: 80px;
+}
+
+.hideMoreComment {
+  text-align: center;
 }
