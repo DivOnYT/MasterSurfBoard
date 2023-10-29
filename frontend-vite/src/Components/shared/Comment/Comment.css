@@ -1,10 +1,24 @@
-.frame-comment {
+.frame-comment{
   background-color: #eef6ff;
   height: 119px;
   position: relative;
   width: 547px;
-  border-radius: 50px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+}
 
+.frame-comment.desexpended {
+  background-color: #eef6ff;
+  height: 119px;
+  position: relative;
+  width: 547px;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+
+}
+
+.frame-comment.expanded {
+  height: 100%;
 }
 
 .frame-comment .CommentAvatar {
@@ -96,4 +110,6 @@
 
 .hideMoreComment {
   text-align: center;
+  position: relative;
+  height: auto;
 }

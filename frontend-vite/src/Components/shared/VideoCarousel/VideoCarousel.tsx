@@ -21,7 +21,6 @@ import one_hundred from "../../../Resources/Videos/one_hundred.mp4"
 
 const VideoCarousel = () => {
     const [isPausedSlider, pauseSlider] = React.useState(false)
-    console.log(isPausedSlider)
     const videoProperties = [
         {
             id: 0,

@@ -30,7 +30,11 @@ const Comment = (data: any) => {
     }
 
     const handleCommentClick = () => {
-        setActiveComment(comment)
+        if (activeComment.length- "  ...".length < 200) {
+            setActiveComment(comment)
+        }else {
+            setActiveComment(comment.substring(0, 200) + " ...")
+        }
     }
 
     useEffect(() => {
@@ -39,17 +43,19 @@ const Comment = (data: any) => {
 
     return (
         <>
-            <div className="frame-comment">
+            <div className={`frame-comment ${((activeComment.length-5 < 200 && comment.length>200) || ()) ? 'desexpended' : 'expended'}`} >
                 <img className="CommentAvatar" alt={"Avatar of " + user.username} src={user.avatar}/>
                 <div className="text-wrapper">{user.username}</div>
                 <div className="overlap-group">
-                    <p className="CommentText" style = {{ cursor: commentCursor}} onClick={(comment.length < 200) ? null : handleCommentClick}>{activeComment}
+                    <p className="CommentText" style = {{ cursor: commentCursor}}>
+                        {activeComment}
                     </p>
-                    {(activeComment.length > 200) &&
-                        <p className={"hideMoreComment"}>-- Hide More --</p>
-                    }
+
                     <img className="heart" alt="Heart" src={Heart}/>
                 </div>
+                {(activeComment.length > 200) &&
+                        <p onClick={handleCommentClick} className={"hideMoreComment"}>-- Hide More --</p>
+                    }
                 <div className="text-wrapper-2">6j</div>
                 {isVerified &&
                   <img className="verified-badge" alt="Verified badge" src={VerifiedBadge}/>
