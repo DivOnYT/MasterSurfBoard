@@ -42,27 +42,34 @@ const Comment = (data: any) => {
     }, []);
 
     return (
-        <>
-            <div className={`frame-comment ${((activeComment.length-5 < 200 && comment.length>200) || ()) ? 'desexpended' : 'expended'}`} >
+        <div>
+            <div
+                className={`frame-comment ${((activeComment.length - 5 < 200 && comment.length > 200)) ? 'desexpended' : 'expended'}`}>
                 <img className="CommentAvatar" alt={"Avatar of " + user.username} src={user.avatar}/>
                 <div className="text-wrapper">{user.username}</div>
                 <div className="overlap-group">
-                    <p className="CommentText" style = {{ cursor: commentCursor}}>
+                    <p className="CommentText" style={{cursor: commentCursor}}>
                         {activeComment}
                     </p>
-
-                    <img className="heart" alt="Heart" src={Heart}/>
+                    <div className={"ShowHideFrame"}>
+                        <img className="heart" alt="Heart" src={Heart}/>
+                        {(activeComment.length > 200) &&
+                          <p onClick={handleCommentClick}
+                             className={"hideMoreComment"}>{(activeComment.length - 5 < 200 && comment.length > 200) ? "-- Show More --" : "-- Hide More --"}</p>
+                        }
+                    </div>
                 </div>
-                {(activeComment.length > 200) &&
-                        <p onClick={handleCommentClick} className={"hideMoreComment"}>-- Hide More --</p>
-                    }
+
                 <div className="text-wrapper-2">6j</div>
                 {isVerified &&
                   <img className="verified-badge" alt="Verified badge" src={VerifiedBadge}/>
                 }
                 <img className="surfer-PRO-tag" alt="Surfer PRO tag" src={Surftag}/>
+
+
             </div>
-        </>
+        </div>
+
     );
 
 

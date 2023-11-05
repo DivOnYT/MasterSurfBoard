@@ -43,7 +43,7 @@
 .CommentsList {
     display: flex;
     flex-direction: column;
-    position: absolute;
+    position: relative;
     background-color: #eef6ff;
     top: 100px;
     height: 575px;
