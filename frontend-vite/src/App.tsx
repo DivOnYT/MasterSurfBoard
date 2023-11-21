@@ -11,6 +11,7 @@ import NavBar from "./Components/shared/NavBar/NavBar"
 import Footer from "./Components/shared/Footer/Footer"
 import PlansPage from "./Pages/Plans/Plans"
 import VideosPage from "./Pages/Videos/Videos"
+import UserPortal from "./Pages/UserPortal/UserPortal"
 
 
 const App = () => {
@@ -24,7 +25,7 @@ const App = () => {
                     <Route path={'/beginner'} element={<BeginnerPage/>}/>
                     <Route path={'/plans'} element={<PlansPage/>}/>
                     <Route path={'/watch'} element={<VideosPage/>}/>
-                    <Route path={'/account/*'} element={<VideosPage/>}/>
+                    <Route path={'/account/*'} element={<UserPortal/>}/>
                     <Route path={'/watch'} element={<Videos/>}/>
                     <Route path={'/about'} element={<About/>}/>
                     <Route path={'*'} element={<Page404/>}/>
