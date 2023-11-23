@@ -25,7 +25,10 @@ const App = () => {
                     <Route path={'/beginner'} element={<BeginnerPage/>}/>
                     <Route path={'/plans'} element={<PlansPage/>}/>
                     <Route path={'/watch'} element={<VideosPage/>}/>
-                    <Route path={'/account/*'} element={<UserPortal/>}/>
+                    <Route path={"/account/"}>
+                        <Route path={'me/'} element={<Page404/>}/>
+                        <Route path={'*'} element={<UserPortal/>}/>
+                    </Route>
                     <Route path={'/watch'} element={<Videos/>}/>
                     <Route path={'/about'} element={<About/>}/>
                     <Route path={'*'} element={<Page404/>}/>
