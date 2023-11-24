@@ -1,0 +1,22 @@
+# Utiliser une image Python pour Django
+FROM python:3.9
+
+# Mettre en place le répertoire de travail dans l'image
+WORKDIR /app
+
+# Copier les dépendances de Django et installer les paquets
+COPY requirements.txt /app/
+RUN pip install -r requirements.txt
+
+# Copier tout le code source dans l'image
+COPY . /app/
+
+# Définir les variables d'environnement Django
+ENV DJANGO_SETTINGS_MODULE=nom_de_votre_projet.settings
+
+# Exposer le port sur lequel le serveur Django fonctionne
+EXPOSE 8000
+
+# Commande pour lancer le serveur Django
+CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
+

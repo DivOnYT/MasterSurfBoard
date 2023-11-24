@@ -1,0 +1,21 @@
+# Utiliser une image Node.js pour React
+FROM node:14
+
+# Mettre en place le répertoire de travail dans l'image
+WORKDIR /app
+
+# Copier les fichiers de dépendances et installer les packages
+COPY package.json yarn.lock /app/
+RUN yarn install
+
+# Copier tout le code source dans l'image
+COPY . /app/
+
+# Construire l'application React
+RUN yarn build
+
+# Exposer le port sur lequel l'application React fonctionne
+EXPOSE 3000
+
+# Commande pour lancer l'application React
+CMD ["yarn", "start"]

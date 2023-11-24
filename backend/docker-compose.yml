@@ -1,0 +1,15 @@
+version: '3'
+
+services:
+  django:
+    build: chemin_vers_votre_projet_django
+    ports:
+      - "8000:8000"
+    # Ajoutez d'autres configurations selon vos besoins (base de données, etc.)
+
+  react:
+    build: chemin_vers_votre_projet_react
+    ports:
+      - "3000:3000"
+    # Ajoutez d'autres configurations selon vos besoins (serveur de développement, etc.)
+
