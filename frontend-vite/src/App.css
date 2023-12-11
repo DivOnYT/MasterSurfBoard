@@ -40,21 +40,28 @@ ul {
 
 @font-face {
   font-family: 'Sora';
-  src: url('../../Resources/fonts/Sora-Regular.ttf') format('truetype');
+  src: url('../src/Resources/fonts/Sora-Regular.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'Sora-Bold';
-  src: url('../../Resources/fonts/Sora-Bold.ttf') format('truetype');
+  src: url('../src/Resources/fonts/Sora-Bold.ttf') format('truetype');
   font-weight: bold;
   font-style: normal;
 }
 
 @font-face {
   font-family: 'Sora-ExtraBold';
-  src: url('../../Resources/fonts/Sora-ExtraBold.ttf') format('truetype');
+  src: url('../src/Resources/fonts/Sora-ExtraBold.ttf') format('truetype');
+  font-weight: 800; /* Correspond à l'ExtraBold dans Sora */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Sora-SemiBold';
+  src: url('../src/Resources/fonts/Sora-SemiBold.ttf') format('truetype');
   font-weight: 800; /* Correspond à l'ExtraBold dans Sora */
   font-style: normal;
 }

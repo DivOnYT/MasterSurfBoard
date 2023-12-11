@@ -1,106 +1,95 @@
-// @ts-ignore
-import React, {Component, useEffect, useState} from 'react';
-import "./UserPortal.css"
+import React, { useState } from 'react';
+import './UserPortal.css';
 import Modal from 'react-modal';
 
-import waveAsset from "../../Resources/Images/wave-asset-inverted.svg"
+import InscriptionPortal from "../../Components/shared/InscriptionPortal/InscriptionPortal";
+import ConnexionPortal from "../../Components/shared/ConnexionPortal/ConnexionPortal";
 
-Modal.setAppElement('#root'); // Définir l'élément racine de l'application pour la modal
+import waveAsset from '../../Resources/Images/wave-asset-inverted.svg';
 
-const UserPortal = ({data}: any) => {
-  const [modalIsOpen, setModalIsOpen] = useState(false);
-  const [username, setUsername] = useState('');
-  const [password, setPassword] = useState('');
+Modal.setAppElement('#root');
 
-  const openModal = () => {
-    setModalIsOpen(true);
+const UserPortal = ({ data }: any) => {
+  const [showModalInscription, setShowModalInscription] = useState(false);
+  const [showModalConnexion, setShowModalConnexion] = useState(false);
+
+  const handleOpenInscriptionModal = () => {
+    setShowModalInscription(true);
   };
 
-  const closeModal = () => {
-    setModalIsOpen(false);
+  const handleCloseInscriptionModal = () => {
+    setShowModalInscription(false);
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
+  const handleOpenConnexionModal = () => {
+    setShowModalConnexion(true);
+  };
 
-    // Votre logique de gestion de la soumission du formulaire
-    // ...
-
-    closeModal(); // Fermer la modal après la soumission du formulaire
+  const handleCloseConnexionModal = () => {
+    setShowModalConnexion(false);
   };
 
   return (
       <div>
-        <button onClick={openModal}>Ouvrir la modal</button>
-        <Modal
-            isOpen={modalIsOpen}
-            onRequestClose={closeModal}
-            contentLabel="Formulaire de connexion"
-        >
-          <h2>Formulaire de connexion</h2>
-          <form onSubmit={handleSubmit}>
-            <label htmlFor="username">Nom d'utilisateur :</label>
-            <input
-                type="text"
-                id="username"
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
-                required
-            /><br/><br/>
-
-            <label htmlFor="password">Mot de passe :</label>
-            <input
-                type="password"
-                id="password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                required
-            /><br/><br/>
-
-            <button type="submit">Se connecter</button>
-          </form>
-          <button onClick={closeModal}>Fermer la modal</button>
-        </Modal>
-
         <div className="user-portal">
-
           <div className="overlap-wrapper">
-
             <div className="overlap">
-
               <div className="haut"></div>
-
               <div className="frame-boutons">
-
                 <div className="overlap-group">
-
                   <div className="wave-asset"></div>
-
-                  <div className="bouton-register">
-
-                    <div className="register">Enregistrement</div>
-
+                  <div className="bouton-register" onClick={handleOpenInscriptionModal}>
+                    <div className="register">Inscription</div>
                   </div>
+
+                  <Modal
+                      isOpen={showModalInscription}
+                      onRequestClose={handleCloseInscriptionModal}
+                      contentLabel="Inscription Modal"
+                      style={{
+                        overlay: {
+                          backgroundColor: 'rgba(0, 0, 0, 0.5)', // Couleur de l'arrière-plan de la modal
+                        },
+                        content: {
+                          backgroundColor: "#eef6ff",
+                          width: '90%', // Largeur de la modal
+                          height: '85%', // Hauteur de la modal
+                          margin: 'auto' // Centre la modal horizontalement et verticalement
+                          // Autres styles CSS personnalisés
+                        }
+                      }}
+                  >
+                    <InscriptionPortal data={handleCloseInscriptionModal}/>
+                  </Modal>
+
                   <div className="separator"></div>
-
-                  <div className="bouton-login">
-
+                  <div className={'bouton-login'} onClick={handleOpenConnexionModal}>
                     <div className="login">Connexion</div>
-
                   </div>
-
-
-
+                  <Modal
+                      isOpen={showModalConnexion}
+                      onRequestClose={handleCloseConnexionModal}
+                      contentLabel="Connexion Modal"
+                      style={{
+                        overlay: {
+                          backgroundColor: 'rgba(0, 0, 0, 0.5)', // Couleur de l'arrière-plan de la modal
+                        },
+                        content: {
+                          backgroundColor: "#eef6ff",
+                          width: '90%', // Largeur de la modal
+                          height: '85%', // Hauteur de la modal
+                          margin: 'auto' // Centre la modal horizontalement et verticalement
+                          // Autres styles CSS personnalisés
+                        }
+                      }}
+                  >
+                    <ConnexionPortal data={handleCloseConnexionModal}/>
+                  </Modal>
                 </div>
-
               </div>
-
             </div>
-
           </div>
-
         </div>
-
       </div>
   );
 };

@@ -1,0 +1,33 @@
+.ConnexionModal {
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #eef6ff;
+    user-select: none;
+}
+
+
+.ConnexionLabel {
+    position: relative;
+    -webkit-text-stroke: 2px #FFFFFF;
+    font-family: "Sora-SemiBold", Helvetica serif;
+    font-weight: 600;
+    color: #233680;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.ConnexionWaveAsset {
+  position: absolute;
+  top: 40%;
+}
+
+.ConnexionWaveAsset .wave-asset {
+  position: absolute;
+  width: 100vw; /* Longueur de 200px */
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
