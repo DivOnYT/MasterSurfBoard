@@ -1,11 +1,11 @@
 .ConnexionModal {
-    display: flex;
-    justify-content: center;
-    overflow: hidden;
-    background-color: #eef6ff;
-    user-select: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #eef6ff;
+  user-select: none;
 }
-
 
 .ConnexionLabel {
     position: relative;
@@ -20,8 +20,11 @@
 }
 
 .ConnexionWaveAsset {
-  position: absolute;
-  top: 40%;
+    position: absolute;
+    top: 40%;
+    height: 60vh;
+    width: 100vw;
+
 }
 
 .ConnexionWaveAsset .wave-asset {
@@ -30,4 +33,17 @@
   top: 0;
   left: 50%;
   transform: translateX(-50%);
+}
+
+.ConnexionWaveAsset .Bas {
+    position: relative;
+    background-color: #FFFFFF;
+    top: 30%;
+    width: 100vw;
+    height: 40vh;
+}
+
+.ConnexionModal .FrameLabels {
+  display: flex;
+  flex-direction: row;
 }

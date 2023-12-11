@@ -51,6 +51,7 @@ const UserPortal = ({ data }: any) => {
                           backgroundColor: 'rgba(0, 0, 0, 0.5)', // Couleur de l'arrière-plan de la modal
                         },
                         content: {
+                          overflow: "hidden",
                           backgroundColor: "#eef6ff",
                           width: '90%', // Largeur de la modal
                           height: '85%', // Hauteur de la modal
@@ -75,6 +76,7 @@ const UserPortal = ({ data }: any) => {
                           backgroundColor: 'rgba(0, 0, 0, 0.5)', // Couleur de l'arrière-plan de la modal
                         },
                         content: {
+                          overflow: "hidden",
                           backgroundColor: "#eef6ff",
                           width: '90%', // Largeur de la modal
                           height: '85%', // Hauteur de la modal

@@ -15,9 +15,11 @@ const ConnexionPortal = ({data} : any) => {
             </div>
             <div className={"ConnexionWaveAsset"}>
                 <img className={"wave-asset"} src={waveAsset}/>
+                <div className={"Bas"}></div>
             </div>
-            <div>
-
+            <div className={"FrameLabels"}>
+                <h1>salut</h1>
+                <p> ooucuuc</p>
             </div>
         </div>
     );
