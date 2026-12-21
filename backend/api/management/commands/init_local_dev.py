@@ -9,11 +9,11 @@ UserModel = get_user_model()
 
 User = [
     {
-        'Nom': 'Côme',
-        'prenom': "d'Hérouville",
-        "pseudo": "DivOnYT",
-        "Account_Creation": 11022006,
-        "avatar": "salut",
+        'Nom': 'Test',
+        'prenom': "Utilisateur Test",
+        "pseudo": "test-surfer-1",
+        "Account_Creation": 20240101,
+        "avatar": "https://example.test/avatar-1.png",
         "sub_plan": "Premium",
         "Sex": 0,
         "tags": [
@@ -23,11 +23,11 @@ User = [
         ]
     },
     {
-        'Nom': 'Artus',
-        'prenom': "d'Hérouville",
-        "pseudo": "Dark Vador",
-        "Account_Creation": 11022006,
-        "avatar": "salut",
+        'Nom': 'Test',
+        'prenom': "Utilisateur Test",
+        "pseudo": "test-surfer-2",
+        "Account_Creation": 20240102,
+        "avatar": "https://example.test/avatar-2.png",
         "sub_plan": "Premium",
         "Sex": 0,
         "tags": [
@@ -37,11 +37,11 @@ User = [
         ]
     },
     {
-        'Nom': 'Roch',
-        'prenom': "d'Hérouville",
-        "pseudo": "Patator",
-        "Account_Creation": 11022006,
-        "avatar": "salut",
+        'Nom': 'Test',
+        'prenom': "Utilisateur Test",
+        "pseudo": "test-surfer-3",
+        "Account_Creation": 20240103,
+        "avatar": "https://example.test/avatar-3.png",
         "sub_plan": "Premium",
         "Sex": 1,
         "tags": [
@@ -52,7 +52,7 @@ User = [
     }
 ]
 
-ADMIN_ID = 'admin-oc'
+ADMIN_ID = 'test-admin'
 
 
 class Command(BaseCommand):
