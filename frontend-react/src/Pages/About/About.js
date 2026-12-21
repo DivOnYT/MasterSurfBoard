@@ -95,8 +95,7 @@ class About extends Component{
                       <span className={'yellow'}> all </span>
                       your emails :)
                       <br/><br/>
-                      Here it is :
-                      <span className={'blue'}> MasterSurfBoard@gmail.com</span>
+                      Contact us through our social media.
                     </p>
                     <h5>Contact us by Social Medias</h5>
                     <p>

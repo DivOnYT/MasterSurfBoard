@@ -2,3 +2,4 @@ django
 djangorestframework
 urllib3
 requests
+rest_framework_jwt

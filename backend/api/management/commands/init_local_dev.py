@@ -1,3 +1,5 @@
+import os
+
 from django.core.management.base import BaseCommand
 from django.contrib.auth import get_user_model
 
@@ -51,13 +53,19 @@ User = [
 ]
 
 ADMIN_ID = 'admin-oc'
-ADMIN_PASSWORD = 'toor'
 
 
 class Command(BaseCommand):
     help = 'Initialize project for local development'
 
     def handle(self, *args, **options):
+        admin_password = os.environ.get('DJANGO_ADMIN_PASSWORD')
+        if not admin_password:
+            raise RuntimeError('DJANGO_ADMIN_PASSWORD must be set to initialize the admin account.')
+        admin_email = os.environ.get('DJANGO_ADMIN_EMAIL')
+        if not admin_email:
+            raise RuntimeError('DJANGO_ADMIN_EMAIL must be set to initialize the admin account.')
+
         self.stdout.write(self.style.MIGRATE_HEADING(self.help))
 
         Users.objects.all().delete()
@@ -72,6 +80,6 @@ class Command(BaseCommand):
                                             Sex=data["Sex"],
                                             tags=data["tags"])
 
-        UserModel.objects.create_superuser(ADMIN_ID, 'comedhe83@gmail.com', ADMIN_PASSWORD)
+        UserModel.objects.create_superuser(ADMIN_ID, admin_email, admin_password)
 
         self.stdout.write(self.style.SUCCESS("All Done !"))
